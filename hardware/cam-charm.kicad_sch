@@ -1,0 +1,308 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "85c43249-5fb0-528d-97a1-967a6f094914")
+	(paper "A3")
+	(title_block
+		(title "cam-charm — root")
+		(date "2026-12-23")
+		(rev "A")
+		(company "cam-charm")
+		(comment 1 "STM32H750 + OV2640 keychain camera")
+	)
+	(lib_symbols)
+	(sheet
+		(at 30 40)
+		(size 90 50)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "022c6fa0-f05f-5d5b-b592-7e66f99f7894")
+		(property "Sheetname" "power"
+			(at 30 39.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/power.kicad_sch"
+			(at 30 90.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cam-charm"
+				(path "/85c43249-5fb0-528d-97a1-967a6f094914"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "Power: USB-C, charger, power path, LDO"
+		(exclude_from_sim no)
+		(at 33 65 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid "39ee7013-4c9e-5817-add5-d9aa606fe0d8")
+	)
+	(sheet
+		(at 150 40)
+		(size 90 50)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bbcebe2a-3ab5-5817-a834-8e0596e9cd5d")
+		(property "Sheetname" "mcu"
+			(at 150 39.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/mcu.kicad_sch"
+			(at 150 90.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cam-charm"
+				(path "/85c43249-5fb0-528d-97a1-967a6f094914"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text "MCU: STM32H750VBT6, clock, SWD, buttons"
+		(exclude_from_sim no)
+		(at 153 65 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid "6aaad7b7-adfb-5b84-b885-837864b738f6")
+	)
+	(sheet
+		(at 270 40)
+		(size 90 50)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2368e1a3-ae17-506c-8c04-7e7d234e4223")
+		(property "Sheetname" "camera"
+			(at 270 39.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/camera.kicad_sch"
+			(at 270 90.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cam-charm"
+				(path "/85c43249-5fb0-528d-97a1-967a6f094914"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text "Camera: OV2640 FPC 24p"
+		(exclude_from_sim no)
+		(at 273 65 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid "7505234e-cf45-5e6b-8a66-df50bf1daaf3")
+	)
+	(sheet
+		(at 30 120)
+		(size 90 50)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d39133b9-e07a-5214-baf1-4c2bd5c5307e")
+		(property "Sheetname" "storage"
+			(at 30 119.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/storage.kicad_sch"
+			(at 30 170.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cam-charm"
+				(path "/85c43249-5fb0-528d-97a1-967a6f094914"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text "Storage: QSPI flash, microSD"
+		(exclude_from_sim no)
+		(at 33 145 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid "650edcf5-f8fa-5e02-951a-f1f0040ee33e")
+	)
+	(sheet
+		(at 150 120)
+		(size 90 50)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b6b82f5f-b4d4-519c-a405-dcc6a9a417d1")
+		(property "Sheetname" "ui"
+			(at 150 119.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/ui.kicad_sch"
+			(at 150 170.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cam-charm"
+				(path "/85c43249-5fb0-528d-97a1-967a6f094914"
+					(page "6")
+				)
+			)
+		)
+	)
+	(text "UI: LCD ST7735S, flash LED"
+		(exclude_from_sim no)
+		(at 153 145 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid "b267cbbd-c081-52ec-9975-022ab49a4084")
+	)
+	(text "Máy ảnh móc khóa STM32H750 + OV2640 — rev A. Nối giữa các sheet bằng global label."
+		(exclude_from_sim no)
+		(at 30 220 0)
+		(effects
+			(font
+				(size 2.5 2.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "ac8620a4-c212-549a-b7d4-f96f2900a4c6")
+	)
+	(text "Theo docs/HUONG_DAN_KICAD.md + bom/bom_h750_camera.csv. Việc còn mở: docs/OPEN_ISSUES.md."
+		(exclude_from_sim no)
+		(at 30 228 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left bottom)
+		)
+		(uuid "4afe60de-f754-583f-8216-ea9af7edb315")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

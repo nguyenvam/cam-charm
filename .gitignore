@@ -1,0 +1,19 @@
+# KiCad: file tạm, backup, cấu hình riêng từng máy
+*-backups/
+*.bak
+*.kicad_prl
+_autosave-*
+~*.lck
+*.lck
+fp-info-cache
+\#auto_saved_files\#
+
+# Python
+__pycache__/
+*.pyc
+
+# KiCad 10 local history (repo git riêng do KiCad tạo)
+.history/
+
+# Script sinh schematic/PCB nội bộ — không đưa lên repo
+tools/

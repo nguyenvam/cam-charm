@@ -1,0 +1,24 @@
+** Drc report for cam-charm.kicad_pcb **
+** Created on 2026-12-23T20:51:25 **
+** Report includes: Errors, Warnings **
+
+** Found 2 DRC violations **
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(100.9500 mm, 100.9500 mm): Zone 'PLANE_GND' [GND] on GND, priority 0
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(100.9500 mm, 100.9500 mm): Zone 'PLANE_3V3' [3V3] on 3V3, priority 0
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
