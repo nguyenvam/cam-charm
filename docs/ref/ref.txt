@@ -1,0 +1,2 @@
+cái này là board đã bán trên hiện trường tôi đã muốn tạn dụng i2c bus và cam của nó nhé. 
+https://deepbluembedded.com/stm32h750-development-board-pinout-schematic-datasheet/

@@ -6,16 +6,16 @@ Máy ảnh móc khóa STM32H750VBT6 + OV2640, vỏ kiểu CharmCam (58 × 24.5 �
 
 ```
 cam-charm/
-├── docs/        HUONG_DAN_KICAD.md (yêu cầu thiết kế), OPEN_ISSUES.md (việc còn mở)
+├── docs/        HUONG_DAN_KICAD.md (yêu cầu), OPEN_ISSUES.md (chi tiết việc mở), state.md (theo dõi tiến độ)
 ├── bom/         bom_h750_camera.csv
 ├── hardware/    project KiCad — mở cam-charm.kicad_pro
-│   ├── sheets/      power, mcu, camera, storage, ui
-│   └── libraries/   symbol riêng của project (RT9013, FPC OV2640, LCD placeholder)
+│   ├── sheets/      power, mcu, camera, storage, ui (STM32 chia 6 unit nằm trên các sheet)
+│   └── libraries/   symbol riêng (RT9013, FPC OV2640, LCD TFT0961, STM32H750 chia 6 unit) + footprint LCD, mouse-bite
 └── outputs/     schematic.pdf, board_outline.pdf, netlist, báo cáo ERC/DRC
 ```
 
 ## Trạng thái — rev A
 
 - Schematic: xong, ERC 0 lỗi, netlist khớp `docs/HUONG_DAN_KICAD.md` mục 2–4.
-- PCB: 4 lớp SIG/GND/3V3/SIG, viền 55 × 21.5 mm, net class. Chưa đặt linh kiện — mở pcbnew, **F8** (Update PCB from Schematic).
-- Linh kiện cần xác nhận và các câu hỏi thiết kế: `docs/OPEN_ISSUES.md`.
+- PCB: 4 lớp SIG/GND/3V3/SIG, viền 55 × 21.5 mm trong khung SMT (rail, fiducial, mouse-bite). Footprint đã đưa sang, xếp ngoài board theo sheet — tự đặt + đi dây.
+- Tiến độ và quyết định cần chốt: `docs/state.md` (chi tiết: `docs/OPEN_ISSUES.md`).
