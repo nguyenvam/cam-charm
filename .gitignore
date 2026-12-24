@@ -17,3 +17,6 @@ __pycache__/
 
 # Script sinh schematic/PCB nội bộ — không đưa lên repo
 tools/
+
+# Bản sao lưu trước khi sửa schematic bằng script
+backup/
