@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "85c43249-5fb0-528d-97a1-967a6f094914")
 	(paper "A3")
 	(title_block
@@ -12,9 +12,908 @@
 		(comment 1 "STM32H750 + OV2640 keychain camera")
 	)
 	(lib_symbols)
+	(rectangle
+		(start 15.24 162.56)
+		(end 185.42 252.73)
+		(stroke
+			(width 0.3)
+			(type dash)
+			(color 0 90 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "682b5fb2-6e16-58e5-bcbd-bbd17d0f151c")
+	)
+	(text "≈ 1.2 V"
+		(exclude_from_sim no)
+		(at 59.69 210.82 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "0001f9f8-fd1f-5e48-9ad2-a890fafac2af")
+	)
+	(text "pin hoặc ≈ 4.7 V"
+		(exclude_from_sim no)
+		(at 59.69 188.595 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "003d643d-0c4a-548e-907b-03c957479c79")
+	)
+	(text "jig kéo lên ≥ 2 V"
+		(exclude_from_sim no)
+		(at 59.69 233.045 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "0043d8b9-5046-5b0c-82b3-e45157c91df0")
+	)
+	(text "TP13"
+		(exclude_from_sim no)
+		(at 19.05 233.045 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "0108ff74-6ee4-5369-9052-06caa5a49f0b")
+	)
+	(text "—"
+		(exclude_from_sim no)
+		(at 59.69 246.38 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "0218a7d7-536f-57e7-8dc9-fb01b2b7e695")
+	)
+	(text "Theo docs/HUONG_DAN_KICAD.md + bom/bom_h750_camera.csv. Việc còn mở: docs/state.md."
+		(exclude_from_sim no)
+		(at 195.58 181.89 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "06e42677-f11d-521f-91f5-2e021645d83f")
+	)
+	(text "TP8"
+		(exclude_from_sim no)
+		(at 19.05 210.82 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "09f56de0-4a26-5870-8cd6-56cbacaca085")
+	)
+	(text "3.30 V"
+		(exclude_from_sim no)
+		(at 59.69 237.49 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "0dc84cfb-ed60-5397-9202-16b608feef66")
+	)
+	(text "TP14"
+		(exclude_from_sim no)
+		(at 19.05 237.49 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "114154e5-7a14-5dd7-8498-e8b6c6e51e9a")
+	)
+	(text "3.30 V"
+		(exclude_from_sim no)
+		(at 59.69 193.04 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a75519d-0a51-5d33-9103-b4839846ad8d")
+	)
+	(text "VSYS"
+		(exclude_from_sim no)
+		(at 34.29 188.595 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c1061a8-ea16-5de7-bb7c-06f9bfeb1985")
+	)
+	(text "Net"
+		(exclude_from_sim no)
+		(at 34.29 175.26 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d2f57d3-4b5d-5a48-93d8-577cefe2ca62")
+	)
+	(text "TP12"
+		(exclude_from_sim no)
+		(at 19.05 228.6 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "20ae3651-ccde-54b2-8d2c-e9be93ff737d")
+	)
+	(text "đo TRƯỚC khi cắm camera"
+		(exclude_from_sim no)
+		(at 95.25 197.485 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e1fa2ea-0685-5477-8c17-8be0ac7c9d66")
+	)
+	(text "2.80 V"
+		(exclude_from_sim no)
+		(at 59.69 197.485 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c7e7496-666e-584c-b0ff-4a0b190f78b3")
+	)
+	(text "TP16"
+		(exclude_from_sim no)
+		(at 19.05 246.38 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f6dbb9b-3ac1-5d3f-a6f2-ee13fe75ade0")
+	)
+	(text "STM32H750VB datasheet: https://www.st.com/resource/en/datasheet/stm32h750vb.pdf"
+		(exclude_from_sim no)
+		(at 195.58 179.04 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "425a23a1-5045-58af-9a25-3dc01e28cb13")
+	)
+	(text "0 V"
+		(exclude_from_sim no)
+		(at 59.69 219.71 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "46abc607-bfa2-5fe9-bdac-320276360613")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 34.29 228.6 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "47f8100f-921f-56c4-9879-6ec00bd24a24")
+	)
+	(text "TP17"
+		(exclude_from_sim no)
+		(at 19.05 250.825 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a18925e-82f4-5724-864e-73c139aef116")
+	)
+	(text "pogo - nguồn từ jig"
+		(exclude_from_sim no)
+		(at 95.25 224.155 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a8d0326-3fd9-5ab9-aef0-3fc8cc57e74d")
+	)
+	(text "TP2"
+		(exclude_from_sim no)
+		(at 19.05 184.15 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "4df180e6-e24b-553b-b595-17e39a396427")
+	)
+	(text "Camera OV2640 24p: https://dl.espressif.com/dl/schematics/Camera_OV2640.pdf"
+		(exclude_from_sim no)
+		(at 195.58 170.49 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "52bbfd51-2a9f-523e-b9e1-51a4114e07fe")
+	)
+	(text "VSYS"
+		(exclude_from_sim no)
+		(at 34.29 224.155 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "52d095a5-d998-59d9-8f91-f12da7962055")
+	)
+	(text "LCD module mẫu: https://www.lcdwiki.com/res/MSP0961/0.96inch_IPS_Schematic.pdf"
+		(exclude_from_sim no)
+		(at 195.58 176.19 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "52ea772a-09b7-5583-8a2c-b9acc66f7243")
+	)
+	(text "sau power path"
+		(exclude_from_sim no)
+		(at 95.25 188.595 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "53907a57-922d-5766-8921-d55b98f64a27")
+	)
+	(text "pogo - nạp SWD"
+		(exclude_from_sim no)
+		(at 95.25 250.19 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "5759e8af-f9ea-489a-ba0b-5e4d9ce9cb11")
+	)
+	(text "TP"
+		(exclude_from_sim no)
+		(at 19.05 175.26 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "57bcb012-f846-5e06-8286-50305a4c552c")
+	)
+	(text "≈ 5.0 V"
+		(exclude_from_sim no)
+		(at 59.69 179.705 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "62fe9c34-e239-5a42-8bd5-6d8967e0ac44")
+	)
+	(text "1.50 V"
+		(exclude_from_sim no)
+		(at 59.69 201.93 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "644e6465-0049-5d30-a529-f6c24990ed70")
+	)
+	(text "Máy ảnh móc khóa STM32H750 + OV2640 — rev A"
+		(exclude_from_sim no)
+		(at 25.4 27.94 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "654e36d6-c927-5018-b564-804b94bc3897")
+	)
+	(text "NRST"
+		(exclude_from_sim no)
+		(at 34.29 250.825 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "67b9bab7-6829-5895-87b9-e071616f6062")
+	)
+	(text "sau khi nhấn POWER"
+		(exclude_from_sim no)
+		(at 95.25 193.04 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "68003561-90b0-5d5f-a84c-bc0421b88dd6")
+	)
+	(text "—"
+		(exclude_from_sim no)
+		(at 59.69 250.825 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c876683-8c21-5114-a7ff-ca13ec1357ba")
+	)
+	(text "VCAP2"
+		(exclude_from_sim no)
+		(at 34.29 215.265 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "6f1991d8-0d32-5b25-85da-2e8ca24757d9")
+	)
+	(text "TP6"
+		(exclude_from_sim no)
+		(at 19.05 201.93 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "6f48bf81-a77b-5aba-96d0-c150736bd9b1")
+	)
+	(text "≈ 3.3 V"
+		(exclude_from_sim no)
+		(at 59.69 206.375 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "706ee89a-d4fa-5fc5-b306-6958ccc01177")
+	)
+	(text "chỉ đo, KHÔNG cấp nguồn"
+		(exclude_from_sim no)
+		(at 95.25 215.265 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "77bd40ca-4afc-5490-92aa-1cd5a9ca73b5")
+	)
+	(text "VBAT_CELL"
+		(exclude_from_sim no)
+		(at 34.29 184.15 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ec36988-890c-538b-a6a7-3b10819ff201")
+	)
+	(text "SWDIO"
+		(exclude_from_sim no)
+		(at 34.29 241.935 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ec4fdb2-458c-5a7a-a0e5-45f781116c30")
+	)
+	(text "chỉ đo, KHÔNG cấp nguồn"
+		(exclude_from_sim no)
+		(at 95.25 210.82 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ecc5522-6509-5276-9b4a-9845f6a387b4")
+	)
+	(text "pogo - bật 3V3 khi nạp"
+		(exclude_from_sim no)
+		(at 95.25 233.045 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f964970-296e-55b2-9489-dde3e56dfbf2")
+	)
+	(text "TP15"
+		(exclude_from_sim no)
+		(at 19.05 241.935 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "81bd10c6-d14a-55f7-9dbc-586dc66cdb0e")
+	)
+	(text "Lưu ý"
+		(exclude_from_sim no)
+		(at 95.25 175.26 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "82ad4164-b6db-51ac-a7c5-ab237b6b57b8")
+	)
+	(text "VBAT_MCU"
+		(exclude_from_sim no)
+		(at 34.29 206.375 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "86a246f8-72ad-5715-bdf2-e1878297aab6")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 34.29 219.71 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "877427a5-8741-5240-97e6-5a0f99668506")
+	)
+	(text "đo TRƯỚC khi cắm camera"
+		(exclude_from_sim no)
+		(at 95.25 201.93 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "8852858b-85f2-51d2-bb58-82e485719da8")
+	)
+	(text "pogo - nạp SWD"
+		(exclude_from_sim no)
+		(at 95.25 241.935 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "8aa6bd16-785d-5625-bf81-2a215a576f69")
+	)
+	(text "điện áp pin"
+		(exclude_from_sim no)
+		(at 95.25 184.15 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "91b43310-8c3f-5ff8-80dc-da0750197f27")
+	)
+	(text "TP11"
+		(exclude_from_sim no)
+		(at 19.05 224.155 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "92e9e735-48a3-5f50-b873-4a7c29f85f2d")
+	)
+	(text "TP1"
+		(exclude_from_sim no)
+		(at 19.05 179.705 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "94b2c99b-f015-5ac3-96b4-da95076b0f1e")
+	)
+	(text "TP7"
+		(exclude_from_sim no)
+		(at 19.05 206.375 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "95c8e129-4f88-56a7-9051-1eca3ae9e45d")
+	)
+	(text "TP9"
+		(exclude_from_sim no)
+		(at 19.05 215.265 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a1b81e9-f428-575a-950e-3969bafda7a2")
+	)
+	(text "3V3"
+		(exclude_from_sim no)
+		(at 34.29 237.49 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "9abaf869-3d62-5cb3-a6f2-11d96d77c028")
+	)
+	(text "TP5"
+		(exclude_from_sim no)
+		(at 19.05 197.485 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c1a82e4-fe22-5590-820e-5e8996446b7a")
+	)
+	(text "que đen"
+		(exclude_from_sim no)
+		(at 95.25 219.71 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1343c8a-f19a-5b39-b150-a64f21b8085e")
+	)
+	(text "3V3"
+		(exclude_from_sim no)
+		(at 34.29 193.04 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "a52f067d-9f34-5a1b-b51e-8d3975774d4f")
+	)
+	(text "2V8_CAM"
+		(exclude_from_sim no)
+		(at 34.29 197.485 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "a7623d78-5d94-533c-9960-574b9570a259")
+	)
+	(text "pogo - jig kiểm tra"
+		(exclude_from_sim no)
+		(at 95.25 237.49 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "a89fed4c-9b6c-5433-aabb-a742c28cc8ee")
+	)
+	(text "LCD TFT0961 datasheet: https://www.lcdwiki.com/res/MSP0961/TFT0961-SPEC.pdf"
+		(exclude_from_sim no)
+		(at 195.58 173.34 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9ba7284-3727-5bf6-b968-724fed216b49")
+	)
+	(text "3.0 – 4.2 V"
+		(exclude_from_sim no)
+		(at 59.69 184.15 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "ac3c3139-0fa7-5b6a-b362-307b55e48f82")
+	)
+	(text "DVDD_CAM"
+		(exclude_from_sim no)
+		(at 34.29 201.93 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "afd55a0b-13f9-59ef-aef0-c0bc8eff1c9f")
+	)
+	(text "chỉ khi cắm USB"
+		(exclude_from_sim no)
+		(at 95.25 179.705 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "b714ad3f-5321-5596-938a-aedb7cae94a6")
+	)
+	(text "TP4"
+		(exclude_from_sim no)
+		(at 19.05 193.04 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "bada6d72-aa64-5579-b5f1-2cb46804532b")
+	)
+	(text "Link kiểm tra:"
+		(exclude_from_sim no)
+		(at 195.58 167.64 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd69e1b9-9cd5-5efa-b5ce-62f418006f0c")
+	)
+	(text "TP10"
+		(exclude_from_sim no)
+		(at 19.05 219.71 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8e34c17-558c-54e4-bead-e6c95c8d12ea")
+	)
+	(text "BẢNG TEST POINT (debug + pogo nạp mạch)"
+		(exclude_from_sim no)
+		(at 17.78 167.64 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8edf95f-5f89-50cc-943f-bdf25794837f")
+	)
+	(text "TP3"
+		(exclude_from_sim no)
+		(at 19.05 188.595 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd1c4fc3-5ba9-5118-b552-b462abcf6695")
+	)
+	(text "≈ 1.2 V"
+		(exclude_from_sim no)
+		(at 59.69 215.265 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd7c93bd-d809-50ac-bdc5-5fd7995ed752")
+	)
+	(text "0 V"
+		(exclude_from_sim no)
+		(at 59.69 228.6 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "d7ed6965-38c2-5af4-a46a-746770bb9c0a")
+	)
+	(text "—"
+		(exclude_from_sim no)
+		(at 59.69 241.935 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "ddfac96c-153a-5421-985c-a62d92bd9868")
+	)
+	(text "pogo"
+		(exclude_from_sim no)
+		(at 95.25 228.6 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "dff8e508-7139-56c3-9c25-896b89f26fce")
+	)
+	(text "luôn có khi còn pin"
+		(exclude_from_sim no)
+		(at 95.25 206.375 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "e23d7c7c-5550-5527-a87f-5c69423ee495")
+	)
+	(text "VCAP1"
+		(exclude_from_sim no)
+		(at 34.29 210.82 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "e5cacaec-4ab1-51e6-b68d-424b38e26f51")
+	)
+	(text "Điện áp đúng"
+		(exclude_from_sim no)
+		(at 59.69 175.26 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "e6c87b06-f02a-582f-b86f-418797581ae4")
+	)
+	(text "pogo - nạp SWD"
+		(exclude_from_sim no)
+		(at 95.25 246.38 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "edd56016-32a0-4066-9f90-3fe5f453f7dd")
+	)
+	(text "jig cấp 3.7 – 4.2 V"
+		(exclude_from_sim no)
+		(at 59.69 224.155 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "ef981050-7641-5840-bd03-5df2e4fceef8")
+	)
+	(text "SWCLK"
+		(exclude_from_sim no)
+		(at 34.29 246.38 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "f3af7eb7-e15b-5921-8c65-9ad1aa75c6f5")
+	)
+	(text "PWR_EN"
+		(exclude_from_sim no)
+		(at 34.29 233.045 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5ec0674-4c4c-525d-947a-06104c76df35")
+	)
+	(text "VBUS"
+		(exclude_from_sim no)
+		(at 34.29 179.705 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "f5f951bb-c891-54bf-be21-45e833630e9d")
+	)
 	(sheet
-		(at 30 40)
-		(size 90 50)
+		(at 25.4 45.72)
+		(size 68.58 50.8)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -29,7 +928,9 @@
 		)
 		(uuid "022c6fa0-f05f-5d5b-b592-7e66f99f7894")
 		(property "Sheetname" "power"
-			(at 30 39.3 0)
+			(at 25.4 45.02 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38,7 +939,9 @@
 			)
 		)
 		(property "Sheetfile" "sheets/power.kicad_sch"
-			(at 30 90.6 0)
+			(at 25.4 97.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -54,73 +957,9 @@
 			)
 		)
 	)
-	(text "Power: USB-C, charger, power path, LDO"
-		(exclude_from_sim no)
-		(at 33 65 0)
-		(effects
-			(font
-				(size 2 2)
-			)
-			(justify left bottom)
-		)
-		(uuid "39ee7013-4c9e-5817-add5-d9aa606fe0d8")
-	)
 	(sheet
-		(at 150 40)
-		(size 90 50)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "bbcebe2a-3ab5-5817-a834-8e0596e9cd5d")
-		(property "Sheetname" "mcu"
-			(at 150 39.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "sheets/mcu.kicad_sch"
-			(at 150 90.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "cam-charm"
-				(path "/85c43249-5fb0-528d-97a1-967a6f094914"
-					(page "3")
-				)
-			)
-		)
-	)
-	(text "MCU: STM32H750VBT6, clock, SWD, buttons"
-		(exclude_from_sim no)
-		(at 153 65 0)
-		(effects
-			(font
-				(size 2 2)
-			)
-			(justify left bottom)
-		)
-		(uuid "6aaad7b7-adfb-5b84-b885-837864b738f6")
-	)
-	(sheet
-		(at 270 40)
-		(size 90 50)
+		(at 177.8 45.72)
+		(size 68.58 50.8)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -135,7 +974,9 @@
 		)
 		(uuid "2368e1a3-ae17-506c-8c04-7e7d234e4223")
 		(property "Sheetname" "camera"
-			(at 270 39.3 0)
+			(at 177.8 45.02 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -144,7 +985,9 @@
 			)
 		)
 		(property "Sheetfile" "sheets/camera.kicad_sch"
-			(at 270 90.6 0)
+			(at 177.8 97.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -160,73 +1003,9 @@
 			)
 		)
 	)
-	(text "Camera: OV2640 FPC 24p"
-		(exclude_from_sim no)
-		(at 273 65 0)
-		(effects
-			(font
-				(size 2 2)
-			)
-			(justify left bottom)
-		)
-		(uuid "7505234e-cf45-5e6b-8a66-df50bf1daaf3")
-	)
 	(sheet
-		(at 30 120)
-		(size 90 50)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "d39133b9-e07a-5214-baf1-4c2bd5c5307e")
-		(property "Sheetname" "storage"
-			(at 30 119.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "sheets/storage.kicad_sch"
-			(at 30 170.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "cam-charm"
-				(path "/85c43249-5fb0-528d-97a1-967a6f094914"
-					(page "5")
-				)
-			)
-		)
-	)
-	(text "Storage: QSPI flash, microSD"
-		(exclude_from_sim no)
-		(at 33 145 0)
-		(effects
-			(font
-				(size 2 2)
-			)
-			(justify left bottom)
-		)
-		(uuid "650edcf5-f8fa-5e02-951a-f1f0040ee33e")
-	)
-	(sheet
-		(at 150 120)
-		(size 90 50)
+		(at 330.2 45.72)
+		(size 68.58 50.8)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -241,7 +1020,9 @@
 		)
 		(uuid "b6b82f5f-b4d4-519c-a405-dcc6a9a417d1")
 		(property "Sheetname" "ui"
-			(at 150 119.3 0)
+			(at 330.2 45.02 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -250,7 +1031,9 @@
 			)
 		)
 		(property "Sheetfile" "sheets/ui.kicad_sch"
-			(at 150 170.6 0)
+			(at 330.2 97.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -266,38 +1049,97 @@
 			)
 		)
 	)
-	(text "UI: LCD ST7735S, flash LED"
+	(sheet
+		(at 101.6 45.72)
+		(size 68.58 50.8)
 		(exclude_from_sim no)
-		(at 153 145 0)
-		(effects
-			(font
-				(size 2 2)
-			)
-			(justify left bottom)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
 		)
-		(uuid "b267cbbd-c081-52ec-9975-022ab49a4084")
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bbcebe2a-3ab5-5817-a834-8e0596e9cd5d")
+		(property "Sheetname" "mcu"
+			(at 101.6 45.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/mcu.kicad_sch"
+			(at 101.6 97.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cam-charm"
+				(path "/85c43249-5fb0-528d-97a1-967a6f094914"
+					(page "3")
+				)
+			)
+		)
 	)
-	(text "Máy ảnh móc khóa STM32H750 + OV2640 — rev A. Nối giữa các sheet bằng global label."
+	(sheet
+		(at 254 45.72)
+		(size 68.58 50.8)
 		(exclude_from_sim no)
-		(at 30 220 0)
-		(effects
-			(font
-				(size 2.5 2.5)
-			)
-			(justify left bottom)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
 		)
-		(uuid "ac8620a4-c212-549a-b7d4-f96f2900a4c6")
-	)
-	(text "Theo docs/HUONG_DAN_KICAD.md + bom/bom_h750_camera.csv. Việc còn mở: docs/OPEN_ISSUES.md."
-		(exclude_from_sim no)
-		(at 30 228 0)
-		(effects
-			(font
-				(size 1.8 1.8)
-			)
-			(justify left bottom)
+		(fill
+			(color 0 0 0 0)
 		)
-		(uuid "4afe60de-f754-583f-8216-ea9af7edb315")
+		(uuid "d39133b9-e07a-5214-baf1-4c2bd5c5307e")
+		(property "Sheetname" "storage"
+			(at 254 45.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/storage.kicad_sch"
+			(at 254 97.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "cam-charm"
+				(path "/85c43249-5fb0-528d-97a1-967a6f094914"
+					(page "5")
+				)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"

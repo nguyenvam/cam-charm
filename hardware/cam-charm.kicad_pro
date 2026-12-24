@@ -242,7 +242,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "A"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -639,7 +639,11 @@
       },
       {
         "netclass": "CAM_PWR",
-        "pattern": "RTC_3V3"
+        "pattern": "*RTC_3V3"
+      },
+      {
+        "netclass": "CAM_PWR",
+        "pattern": "*VBAT_MCU"
       },
       {
         "netclass": "CAM_PWR",
@@ -647,27 +651,23 @@
       },
       {
         "netclass": "USB",
-        "pattern": "USB_D?"
+        "pattern": "*USB_D?"
       },
       {
         "netclass": "HS_SIG",
-        "pattern": "DCMI_*"
+        "pattern": "*DCMI_*"
       },
       {
         "netclass": "HS_SIG",
-        "pattern": "QSPI_*"
+        "pattern": "*QSPI_*"
       },
       {
         "netclass": "HS_SIG",
-        "pattern": "SD_*"
+        "pattern": "*SD_*"
       },
       {
         "netclass": "HS_SIG",
-        "pattern": "*SD_CLK"
-      },
-      {
-        "netclass": "HS_SIG",
-        "pattern": "MCO1"
+        "pattern": "*MCO1"
       },
       {
         "netclass": "HS_SIG",
@@ -800,13 +800,38 @@
       {
         "filename": "cam-charm.kicad_sch",
         "name": "cam-charm",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "85c43249-5fb0-528d-97a1-967a6f094914"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "85c43249-5fb0-528d-97a1-967a6f094914",
+      "cam-charm"
+    ],
+    [
+      "022c6fa0-f05f-5d5b-b592-7e66f99f7894",
+      "power"
+    ],
+    [
+      "bbcebe2a-3ab5-5817-a834-8e0596e9cd5d",
+      "mcu"
+    ],
+    [
+      "2368e1a3-ae17-506c-8c04-7e7d234e4223",
+      "camera"
+    ],
+    [
+      "d39133b9-e07a-5214-baf1-4c2bd5c5307e",
+      "storage"
+    ],
+    [
+      "b6b82f5f-b4d4-519c-a405-dcc6a9a417d1",
+      "ui"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {

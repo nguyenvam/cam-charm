@@ -1,0 +1,60 @@
+(footprint "MouseBite_4x0.5mm_P0.8mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "Mouse-bite cho tab bẻ khung SMT: 4 lỗ NPTH 0.5mm bước 0.8mm")
+	(property "Reference" "REF**"
+		(at 0 -1.2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1f58ba90-6596-523b-a166-1e5e1cdd8e26")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(property "Value" "MouseBite"
+		(at 0 1.2 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "afe18b7b-6fc2-53b3-a755-c3a33848f8db")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(pad "" np_thru_hole circle
+		(at -1.2 0)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "b8a355ea-a2e6-5071-b870-a5efdad12bb1")
+	)
+	(pad "" np_thru_hole circle
+		(at -0.4 0)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "b0008bb7-9e14-5ff4-85fd-57d21660fac1")
+	)
+	(pad "" np_thru_hole circle
+		(at 0.4 0)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "10ab9837-8cd9-58ee-8983-9d5b23299da2")
+	)
+	(pad "" np_thru_hole circle
+		(at 1.2 0)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "540dfc94-26d9-5a79-84cd-3fa64973c7f2")
+	)
+	(embedded_fonts no)
+)

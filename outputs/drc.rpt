@@ -1,18 +1,1090 @@
 ** Drc report for cam-charm.kicad_pcb **
-** Created on 2026-12-23T20:51:25 **
-** Report includes: Errors, Warnings **
+** Created on 2026-12-23T22:53:11 **
+** Report includes: Errors, Warnings, Exclusions **
 
-** Found 2 DRC violations **
-[isolated_copper]: Isolated copper fill
+** Found 4 DRC violations **
+[lib_footprint_mismatch]: Footprint 'ToolingHole_1.152mm' does not match copy in library 'MountingHole'
     Local override; warning
-    @(100.9500 mm, 100.9500 mm): Zone 'PLANE_GND' [GND] on GND, priority 0
-[isolated_copper]: Isolated copper fill
+    @(97.0000 mm, 57.0000 mm): Footprint TH1
+[lib_footprint_mismatch]: Footprint 'ToolingHole_1.152mm' does not match copy in library 'MountingHole'
     Local override; warning
-    @(100.9500 mm, 100.9500 mm): Zone 'PLANE_3V3' [3V3] on 3V3, priority 0
+    @(161.0000 mm, 57.0000 mm): Footprint TH2
+[lib_footprint_mismatch]: Footprint 'ToolingHole_1.152mm' does not match copy in library 'MountingHole'
+    Local override; warning
+    @(97.0000 mm, 87.5000 mm): Footprint TH3
+[lib_footprint_mismatch]: Footprint 'ToolingHole_1.152mm' does not match copy in library 'MountingHole'
+    Local override; warning
+    @(161.0000 mm, 87.5000 mm): Footprint TH4
 
-** Found 0 unconnected pads **
+** Found 262 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.9300 mm, 146.8200 mm): Pad 1 [/camera/CAM_AVDD] of C15 on SIG_TOP
+    @(105.1650 mm, 147.0900 mm): Pad 1 [/camera/CAM_AVDD] of C40 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(105.1650 mm, 147.0900 mm): Pad 1 [/camera/CAM_AVDD] of C40 on SIG_TOP
+    @(111.1875 mm, 147.0900 mm): Pad 2 [/camera/CAM_AVDD] of FB2 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.5700 mm, 146.8200 mm): Pad 1 [/camera/CAM_DOVDD] of C17 on SIG_TOP
+    @(131.6200 mm, 146.8300 mm): Pad 2 [/camera/CAM_DOVDD] of R27 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.1800 mm, 146.8300 mm): Pad 2 [/camera/CAM_PWDN] of R3 on SIG_TOP
+    @(214.2900 mm, 120.9550 mm): Pad 81 [/camera/CAM_PWDN] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.8200 mm, 146.8300 mm): Pad 2 [/camera/CAM_RESET] of R2 on SIG_TOP
+    @(213.7900 mm, 120.9550 mm): Pad 82 [/camera/CAM_RESET] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.5400 mm, 146.8300 mm): Pad 2 [/camera/CAM_SCL] of R4 on SIG_TOP
+    @(207.2900 mm, 120.9550 mm): Pad 95 [/camera/CAM_SCL] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(124.9000 mm, 146.8300 mm): Pad 2 [/camera/CAM_SDA] of R5 on SIG_TOP
+    @(206.7900 mm, 120.9550 mm): Pad 96 [/camera/CAM_SDA] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.2400 mm, 146.8300 mm): Pad 1 [/camera/MCO1] of R23 on SIG_TOP
+    @(218.4650 mm, 126.6300 mm): Pad 67 [/camera/MCO1] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(177.1200 mm, 120.3700 mm): Pad 1 [/mcu/BOOT0] of R1 on SIG_TOP
+    @(181.0100 mm, 120.8800 mm): Pad 1 [/mcu/BOOT0] of SW6 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.0100 mm, 120.8800 mm): Pad 1 [/mcu/BOOT0] of SW6 on SIG_TOP
+    @(184.6100 mm, 120.8800 mm): Pad 1 [/mcu/BOOT0] of SW6 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(207.7900 mm, 120.9550 mm): Pad 94 [/mcu/BOOT0] of U1 on SIG_TOP
+    @(184.6100 mm, 120.8800 mm): Pad 1 [/mcu/BOOT0] of SW6 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.1300 mm, 120.3600 mm): Pad 1 [/mcu/NRST] of C11 on SIG_TOP
+    @(173.6500 mm, 124.8500 mm): PTH pad 4 [/mcu/NRST] of J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.1300 mm, 120.3600 mm): Pad 1 [/mcu/NRST] of C11 on SIG_TOP
+    @(111.0100 mm, 181.5800 mm): Pad 1 [/mcu/NRST] of TP17 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.0100 mm, 120.8800 mm): Pad 1 [/mcu/NRST] of SW7 on SIG_TOP
+    @(173.6500 mm, 124.8500 mm): PTH pad 4 [/mcu/NRST] of J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.6100 mm, 120.8800 mm): Pad 1 [/mcu/NRST] of SW7 on SIG_TOP
+    @(188.0100 mm, 120.8800 mm): Pad 1 [/mcu/NRST] of SW7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.1150 mm, 129.1300 mm): Pad 14 [/mcu/NRST] of U1 on SIG_TOP
+    @(191.6100 mm, 120.8800 mm): Pad 1 [/mcu/NRST] of SW7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(173.6500 mm, 123.5800 mm): PTH pad 3 [/mcu/SWCLK] of J5
+    @(108.4700 mm, 181.5800 mm): Pad 1 [/mcu/SWCLK] of TP16 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(216.7900 mm, 120.9550 mm): Pad 76 [/mcu/SWCLK] of U1 on SIG_TOP
+    @(173.6500 mm, 123.5800 mm): PTH pad 3 [/mcu/SWCLK] of J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(173.6500 mm, 122.3100 mm): PTH pad 2 [/mcu/SWDIO] of J5
+    @(105.9300 mm, 181.5800 mm): Pad 1 [/mcu/SWDIO] of TP15 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(218.4650 mm, 124.1300 mm): Pad 72 [/mcu/SWDIO] of U1 on SIG_TOP
+    @(173.6500 mm, 122.3100 mm): PTH pad 2 [/mcu/SWDIO] of J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.3100 mm, 121.1500 mm): Pad 1 [/mcu/VCAP1] of TP8 on SIG_TOP
+    @(141.6850 mm, 120.6300 mm): Pad 1 [/mcu/VCAP1] of C32 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(215.7900 mm, 136.3050 mm): Pad 48 [/mcu/VCAP1] of U1 on SIG_TOP
+    @(195.3100 mm, 121.1500 mm): Pad 1 [/mcu/VCAP1] of TP8 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.3100 mm, 121.1500 mm): Pad 1 [/mcu/VCAP2] of TP9 on SIG_TOP
+    @(146.1450 mm, 120.6300 mm): Pad 1 [/mcu/VCAP2] of C33 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(218.4650 mm, 123.6300 mm): Pad 73 [/mcu/VCAP2] of U1 on SIG_TOP
+    @(199.3100 mm, 121.1500 mm): Pad 1 [/mcu/VCAP2] of TP9 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.1700 mm, 120.3600 mm): Pad 1 [/mcu/VDDA] of C8 on SIG_TOP
+    @(114.8500 mm, 120.3600 mm): Pad 1 [/mcu/VDDA] of C7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(131.4500 mm, 120.3600 mm): Pad 1 [/mcu/VDDA] of C22 on SIG_TOP
+    @(118.1700 mm, 120.3600 mm): Pad 1 [/mcu/VDDA] of C8 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.7700 mm, 120.3600 mm): Pad 1 [/mcu/VDDA] of C23 on SIG_TOP
+    @(131.4500 mm, 120.3600 mm): Pad 1 [/mcu/VDDA] of C22 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(169.9075 mm, 120.6300 mm): Pad 2 [/mcu/VDDA] of FB1 on SIG_TOP
+    @(134.7700 mm, 120.3600 mm): Pad 1 [/mcu/VDDA] of C23 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.1150 mm, 132.1300 mm): Pad 20 [/mcu/VDDA] of U1 on SIG_TOP
+    @(169.9075 mm, 120.6300 mm): Pad 2 [/mcu/VDDA] of FB1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.1150 mm, 132.6300 mm): Pad 21 [/mcu/VDDA] of U1 on SIG_TOP
+    @(203.1150 mm, 132.1300 mm): Pad 20 [/mcu/VDDA] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.2850 mm, 101.7300 mm): Pad 1 [/power/RTC_3V3] of C41 on SIG_TOP
+    @(125.8000 mm, 109.9000 mm): Pad 3 [/power/RTC_3V3] of U7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(153.3500 mm, 101.9500 mm): Pad 2 [/power/RTC_3V3] of D4 on SIG_TOP
+    @(136.2850 mm, 101.7300 mm): Pad 1 [/power/RTC_3V3] of C41 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.1400 mm, 101.4700 mm): Pad 1 [/power/RTC_3V3] of R29 on SIG_TOP
+    @(153.3500 mm, 101.9500 mm): Pad 2 [/power/RTC_3V3] of D4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.2000 mm, 157.2900 mm): Pad 2 [/storage/QSPI_NCS] of R28 on SIG_TOP
+    @(208.7900 mm, 120.9550 mm): Pad 92 [/storage/QSPI_NCS] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.8200 mm, 157.2900 mm): Pad 1 [/storage/SD_CLK_MCU] of R24 on SIG_TOP
+    @(214.7900 mm, 120.9550 mm): Pad 80 [/storage/SD_CLK_MCU] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.4800 mm, 157.2900 mm): Pad 2 [/storage/SD_CMD] of R13 on SIG_TOP
+    @(213.2900 mm, 120.9550 mm): Pad 83 [/storage/SD_CMD] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.0400 mm, 157.2900 mm): Pad 2 [/storage/SD_D0] of R9 on SIG_TOP
+    @(218.4650 mm, 127.6300 mm): Pad 65 [/storage/SD_D0] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.4000 mm, 157.2900 mm): Pad 2 [/storage/SD_D1] of R10 on SIG_TOP
+    @(218.4650 mm, 127.1300 mm): Pad 66 [/storage/SD_D1] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(113.7600 mm, 157.2900 mm): Pad 2 [/storage/SD_D2] of R11 on SIG_TOP
+    @(215.7900 mm, 120.9550 mm): Pad 78 [/storage/SD_D2] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(117.1200 mm, 157.2900 mm): Pad 2 [/storage/SD_D3] of R12 on SIG_TOP
+    @(215.2900 mm, 120.9550 mm): Pad 79 [/storage/SD_D3] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.8900 mm, 167.7400 mm): Pad 1 [/ui/BTN_DOWN] of C21 on SIG_TOP
+    @(192.2900 mm, 168.2600 mm): Pad 1 [/ui/BTN_DOWN] of SW4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.2900 mm, 168.2600 mm): Pad 1 [/ui/BTN_DOWN] of SW4 on SIG_TOP
+    @(195.8900 mm, 168.2600 mm): Pad 1 [/ui/BTN_DOWN] of SW4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.8900 mm, 168.2600 mm): Pad 1 [/ui/BTN_DOWN] of SW4 on SIG_TOP
+    @(208.2900 mm, 136.3050 mm): Pad 33 [/ui/BTN_DOWN] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.5300 mm, 167.7400 mm): Pad 1 [/ui/BTN_PLAY] of C47 on SIG_TOP
+    @(199.2900 mm, 168.2600 mm): Pad 1 [/ui/BTN_PLAY] of SW5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.2900 mm, 168.2600 mm): Pad 1 [/ui/BTN_PLAY] of SW5 on SIG_TOP
+    @(202.8900 mm, 168.2600 mm): Pad 1 [/ui/BTN_PLAY] of SW5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(202.8900 mm, 168.2600 mm): Pad 1 [/ui/BTN_PLAY] of SW5 on SIG_TOP
+    @(203.1150 mm, 134.1300 mm): Pad 24 [/ui/BTN_PLAY] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.8500 mm, 167.7400 mm): Pad 1 [/ui/BTN_POWER] of C48 on SIG_TOP
+    @(165.0600 mm, 167.7500 mm): Pad 2 [/ui/BTN_POWER] of R34 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(165.0600 mm, 167.7500 mm): Pad 2 [/ui/BTN_POWER] of R34 on SIG_TOP
+    @(167.4000 mm, 167.7500 mm): Pad 1 [/ui/BTN_POWER] of R35 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.4000 mm, 167.7500 mm): Pad 1 [/ui/BTN_POWER] of R35 on SIG_TOP
+    @(203.1150 mm, 134.6300 mm): Pad 25 [/ui/BTN_POWER] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.2500 mm, 167.7400 mm): Pad 1 [/ui/BTN_SHUTTER] of C19 on SIG_TOP
+    @(178.2900 mm, 168.2600 mm): Pad 1 [/ui/BTN_SHUTTER] of SW2 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(178.2900 mm, 168.2600 mm): Pad 1 [/ui/BTN_SHUTTER] of SW2 on SIG_TOP
+    @(181.8900 mm, 168.2600 mm): Pad 1 [/ui/BTN_SHUTTER] of SW2 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.8900 mm, 168.2600 mm): Pad 1 [/ui/BTN_SHUTTER] of SW2 on SIG_TOP
+    @(203.1150 mm, 129.6300 mm): Pad 15 [/ui/BTN_SHUTTER] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.5700 mm, 167.7400 mm): Pad 1 [/ui/BTN_UP] of C20 on SIG_TOP
+    @(185.2900 mm, 168.2600 mm): Pad 1 [/ui/BTN_UP] of SW3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(185.2900 mm, 168.2600 mm): Pad 1 [/ui/BTN_UP] of SW3 on SIG_TOP
+    @(188.8900 mm, 168.2600 mm): Pad 1 [/ui/BTN_UP] of SW3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.8900 mm, 168.2600 mm): Pad 1 [/ui/BTN_UP] of SW3 on SIG_TOP
+    @(203.1150 mm, 130.1300 mm): Pad 16 [/ui/BTN_UP] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.0000 mm, 167.7500 mm): Pad 1 [/ui/FLASH_EN] of R21 on SIG_TOP
+    @(203.1150 mm, 133.1300 mm): Pad 22 [/ui/FLASH_EN] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(151.3600 mm, 167.7500 mm): Pad 1 [/ui/LCD_BL] of R22 on SIG_TOP
+    @(211.7900 mm, 136.3050 mm): Pad 40 [/ui/LCD_BL] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.1900 mm, 169.1300 mm): Pad 7 [/ui/LCD_CS] of J3 on SIG_TOP
+    @(212.2900 mm, 136.3050 mm): Pad 41 [/ui/LCD_CS] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.7900 mm, 169.1300 mm): Pad 5 [/ui/LCD_DC] of J3 on SIG_TOP
+    @(213.2900 mm, 136.3050 mm): Pad 43 [/ui/LCD_DC] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.3900 mm, 169.1300 mm): Pad 3 [/ui/LCD_MOSI] of J3 on SIG_TOP
+    @(213.7900 mm, 136.3050 mm): Pad 44 [/ui/LCD_MOSI] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.4900 mm, 169.1300 mm): Pad 6 [/ui/LCD_RST] of J3 on SIG_TOP
+    @(211.2900 mm, 136.3050 mm): Pad 39 [/ui/LCD_RST] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.0900 mm, 169.1300 mm): Pad 4 [/ui/LCD_SCK] of J3 on SIG_TOP
+    @(212.7900 mm, 136.3050 mm): Pad 42 [/ui/LCD_SCK] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.6125 mm, 147.0900 mm): Pad 1 [2V8_CAM] of FB2 on SIG_TOP
+    @(116.8875 mm, 106.6500 mm): Pad 5 [2V8_CAM] of U5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.8875 mm, 106.6500 mm): Pad 5 [2V8_CAM] of U5 on SIG_TOP
+    @(101.5700 mm, 101.4600 mm): Pad 1 [2V8_CAM] of C26 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.8875 mm, 106.6500 mm): Pad 5 [2V8_CAM] of U5 on SIG_TOP
+    @(237.7700 mm, 102.2500 mm): Pad 1 [2V8_CAM] of TP5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.9300 mm, 120.3600 mm): Pad 1 [3V3] of C1 on SIG_TOP
+    @(98.2500 mm, 120.3600 mm): Pad 1 [3V3] of C2 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.9300 mm, 157.2800 mm): Pad 1 [3V3] of C12 on SIG_TOP
+    @(98.2500 mm, 157.2800 mm): Pad 1 [3V3] of C13 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.9300 mm, 157.2800 mm): Pad 1 [3V3] of C12 on SIG_TOP
+    @(94.9300 mm, 167.7400 mm): Pad 1 [3V3] of C14 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.5700 mm, 120.3600 mm): Pad 1 [3V3] of C3 on SIG_TOP
+    @(98.2500 mm, 120.3600 mm): Pad 1 [3V3] of C2 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.8450 mm, 157.5500 mm): Pad 1 [3V3] of C39 on SIG_TOP
+    @(98.2500 mm, 157.2800 mm): Pad 1 [3V3] of C13 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.8450 mm, 157.5500 mm): Pad 1 [3V3] of C39 on SIG_TOP
+    @(106.0200 mm, 157.2900 mm): Pad 1 [3V3] of R9 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.3900 mm, 181.5800 mm): Pad 1 [3V3] of TP14 on SIG_TOP
+    @(108.2100 mm, 167.7400 mm): Pad 1 [3V3] of C31 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.8900 mm, 101.4600 mm): Pad 1 [3V3] of C27 on SIG_TOP
+    @(98.2500 mm, 101.4600 mm): Pad 1 [3V3] of C25 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.8900 mm, 101.4600 mm): Pad 1 [3V3] of C27 on SIG_TOP
+    @(111.2875 mm, 106.6500 mm): Pad 5 [3V3] of U4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.8900 mm, 120.3600 mm): Pad 1 [3V3] of C4 on SIG_TOP
+    @(101.5700 mm, 120.3600 mm): Pad 1 [3V3] of C3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.8900 mm, 120.3600 mm): Pad 1 [3V3] of C4 on SIG_TOP
+    @(108.2100 mm, 120.3600 mm): Pad 1 [3V3] of C5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.0200 mm, 157.2900 mm): Pad 1 [3V3] of R9 on SIG_TOP
+    @(109.3800 mm, 157.2900 mm): Pad 1 [3V3] of R10 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.3800 mm, 157.2900 mm): Pad 1 [3V3] of R10 on SIG_TOP
+    @(112.7400 mm, 157.2900 mm): Pad 1 [3V3] of R11 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.3800 mm, 157.2900 mm): Pad 1 [3V3] of R10 on SIG_TOP
+    @(108.2100 mm, 167.7400 mm): Pad 1 [3V3] of C31 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.2875 mm, 106.6500 mm): Pad 5 [3V3] of U4 on SIG_TOP
+    @(114.6125 mm, 106.6500 mm): Pad 1 [3V3] of U5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.5300 mm, 120.3600 mm): Pad 1 [3V3] of C6 on SIG_TOP
+    @(108.2100 mm, 120.3600 mm): Pad 1 [3V3] of C5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.5300 mm, 120.3600 mm): Pad 1 [3V3] of C6 on SIG_TOP
+    @(121.4900 mm, 120.3600 mm): Pad 1 [3V3] of C9 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112.7400 mm, 157.2900 mm): Pad 1 [3V3] of R11 on SIG_TOP
+    @(116.1000 mm, 157.2900 mm): Pad 1 [3V3] of R12 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(113.8000 mm, 146.8300 mm): Pad 1 [3V3] of R2 on SIG_TOP
+    @(117.1600 mm, 146.8300 mm): Pad 1 [3V3] of R3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.6125 mm, 108.5500 mm): Pad 3 [3V3] of U5 on SIG_TOP
+    @(114.6125 mm, 106.6500 mm): Pad 1 [3V3] of U5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.6125 mm, 108.5500 mm): Pad 3 [3V3] of U5 on SIG_TOP
+    @(120.2125 mm, 108.5500 mm): Pad 3 [3V3] of U6 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.1000 mm, 157.2900 mm): Pad 1 [3V3] of R12 on SIG_TOP
+    @(117.1600 mm, 146.8300 mm): Pad 1 [3V3] of R3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.4600 mm, 157.2900 mm): Pad 1 [3V3] of R13 on SIG_TOP
+    @(116.1000 mm, 157.2900 mm): Pad 1 [3V3] of R12 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.4600 mm, 157.2900 mm): Pad 1 [3V3] of R13 on SIG_TOP
+    @(126.1800 mm, 157.2900 mm): Pad 1 [3V3] of R28 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.2125 mm, 106.6500 mm): Pad 1 [3V3] of U6 on SIG_TOP
+    @(120.2125 mm, 108.5500 mm): Pad 3 [3V3] of U6 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.2125 mm, 106.6500 mm): Pad 1 [3V3] of U6 on SIG_TOP
+    @(131.8250 mm, 101.7300 mm): Pad 1 [3V3] of C38 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.5200 mm, 146.8300 mm): Pad 1 [3V3] of R4 on SIG_TOP
+    @(123.8800 mm, 146.8300 mm): Pad 1 [3V3] of R5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.5200 mm, 146.8300 mm): Pad 1 [3V3] of R4 on SIG_TOP
+    @(117.1600 mm, 146.8300 mm): Pad 1 [3V3] of R3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.4900 mm, 120.3600 mm): Pad 1 [3V3] of C9 on SIG_TOP
+    @(120.2125 mm, 108.5500 mm): Pad 3 [3V3] of U6 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.4900 mm, 120.3600 mm): Pad 1 [3V3] of C9 on SIG_TOP
+    @(120.5200 mm, 146.8300 mm): Pad 1 [3V3] of R4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.8800 mm, 146.8300 mm): Pad 1 [3V3] of R5 on SIG_TOP
+    @(130.6000 mm, 146.8300 mm): Pad 1 [3V3] of R27 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.2900 mm, 169.1300 mm): Pad 10 [3V3] of J3 on SIG_TOP
+    @(126.1800 mm, 157.2900 mm): Pad 1 [3V3] of R28 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.0900 mm, 120.3600 mm): Pad 1 [3V3] of C24 on SIG_TOP
+    @(150.6050 mm, 120.6300 mm): Pad 1 [3V3] of C34 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.0900 mm, 120.3600 mm): Pad 1 [3V3] of C24 on SIG_TOP
+    @(121.4900 mm, 120.3600 mm): Pad 1 [3V3] of C9 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.6050 mm, 120.6300 mm): Pad 1 [3V3] of C34 on SIG_TOP
+    @(168.3325 mm, 120.6300 mm): Pad 1 [3V3] of FB1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(156.6050 mm, 168.0100 mm): Pad 2 [3V3] of R25 on SIG_TOP
+    @(125.2900 mm, 169.1300 mm): Pad 10 [3V3] of J3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(173.6500 mm, 121.0400 mm): PTH pad 1 [3V3] of J5
+    @(168.3325 mm, 120.6300 mm): Pad 1 [3V3] of FB1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(173.6500 mm, 121.0400 mm): PTH pad 1 [3V3] of J5
+    @(181.0100 mm, 122.3200 mm): Pad 2 [3V3] of SW6 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.0100 mm, 122.3200 mm): Pad 2 [3V3] of SW6 on SIG_TOP
+    @(184.6100 mm, 122.3200 mm): Pad 2 [3V3] of SW6 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.1150 mm, 127.6300 mm): Pad 11 [3V3] of U1 on SIG_TOP
+    @(184.6100 mm, 122.3200 mm): Pad 2 [3V3] of SW6 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.7900 mm, 120.9550 mm): Pad 100 [3V3] of U1 on SIG_TOP
+    @(203.1150 mm, 127.6300 mm): Pad 11 [3V3] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(205.2900 mm, 136.3050 mm): Pad 27 [3V3] of U1 on SIG_TOP
+    @(203.1150 mm, 127.6300 mm): Pad 11 [3V3] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(216.7900 mm, 136.3050 mm): Pad 50 [3V3] of U1 on SIG_TOP
+    @(205.2900 mm, 136.3050 mm): Pad 27 [3V3] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(216.7900 mm, 136.3050 mm): Pad 50 [3V3] of U1 on SIG_TOP
+    @(218.4650 mm, 122.6300 mm): Pad 75 [3V3] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(233.7700 mm, 102.2500 mm): Pad 1 [3V3] of TP4 on SIG_TOP
+    @(218.4650 mm, 122.6300 mm): Pad 75 [3V3] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(94.9300 mm, 101.4600 mm): Pad 1 [BAT_ADC] of C18 on SIG_TOP
+    @(195.0800 mm, 101.4700 mm): Pad 2 [BAT_ADC] of R18 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(197.4200 mm, 101.4700 mm): Pad 1 [BAT_ADC] of R19 on SIG_TOP
+    @(195.0800 mm, 101.4700 mm): Pad 2 [BAT_ADC] of R18 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(207.7900 mm, 136.3050 mm): Pad 32 [BAT_ADC] of U1 on SIG_TOP
+    @(197.4200 mm, 101.4700 mm): Pad 1 [BAT_ADC] of R19 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.1150 mm, 133.6300 mm): Pad 23 [BAT_MEAS_EN] of U1 on SIG_TOP
+    @(210.8600 mm, 101.4700 mm): Pad 1 [BAT_MEAS_EN] of R31 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.2100 mm, 101.4600 mm): Pad 1 [DVDD_CAM] of C28 on SIG_TOP
+    @(98.2500 mm, 146.8200 mm): Pad 1 [DVDD_CAM] of C16 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.4875 mm, 106.6500 mm): Pad 5 [DVDD_CAM] of U6 on SIG_TOP
+    @(108.2100 mm, 101.4600 mm): Pad 1 [DVDD_CAM] of C28 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.4875 mm, 106.6500 mm): Pad 5 [DVDD_CAM] of U6 on SIG_TOP
+    @(241.7700 mm, 102.2500 mm): Pad 1 [DVDD_CAM] of TP6 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(95.8900 mm, 120.3600 mm): Pad 2 [GND] of C1 on SIG_TOP
+    @(95.8900 mm, 146.8200 mm): Pad 2 [GND] of C15 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(95.8900 mm, 146.8200 mm): Pad 2 [GND] of C15 on SIG_TOP
+    @(99.2100 mm, 146.8200 mm): Pad 2 [GND] of C16 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(98.3100 mm, 181.5800 mm): Pad 1 [GND] of TP12 on SIG_TOP
+    @(99.2100 mm, 167.7400 mm): Pad 2 [GND] of C19 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(99.2100 mm, 101.4600 mm): Pad 2 [GND] of C25 on SIG_TOP
+    @(95.8900 mm, 101.4600 mm): Pad 2 [GND] of C18 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(99.2100 mm, 120.3600 mm): Pad 2 [GND] of C2 on SIG_TOP
+    @(95.8900 mm, 120.3600 mm): Pad 2 [GND] of C1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(99.2100 mm, 146.8200 mm): Pad 2 [GND] of C16 on SIG_TOP
+    @(102.5300 mm, 146.8200 mm): Pad 2 [GND] of C17 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(99.2100 mm, 146.8200 mm): Pad 2 [GND] of C16 on SIG_TOP
+    @(99.2100 mm, 157.2800 mm): Pad 2 [GND] of C13 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(99.2100 mm, 157.2800 mm): Pad 2 [GND] of C13 on SIG_TOP
+    @(95.8900 mm, 157.2800 mm): Pad 2 [GND] of C12 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(99.2100 mm, 157.2800 mm): Pad 2 [GND] of C13 on SIG_TOP
+    @(103.3950 mm, 157.5500 mm): Pad 2 [GND] of C39 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(99.2100 mm, 167.7400 mm): Pad 2 [GND] of C19 on SIG_TOP
+    @(95.8900 mm, 167.7400 mm): Pad 2 [GND] of C14 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(99.7500 mm, 107.1500 mm): Pad 1 [GND] of TP10 on SIG_TOP
+    @(103.4125 mm, 107.6000 mm): Pad 2 [GND] of U3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.5300 mm, 101.4600 mm): Pad 2 [GND] of C26 on SIG_TOP
+    @(99.2100 mm, 101.4600 mm): Pad 2 [GND] of C25 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.5300 mm, 120.3600 mm): Pad 2 [GND] of C3 on SIG_TOP
+    @(99.2100 mm, 120.3600 mm): Pad 2 [GND] of C2 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.5300 mm, 167.7400 mm): Pad 2 [GND] of C20 on SIG_TOP
+    @(105.8500 mm, 167.7400 mm): Pad 2 [GND] of C21 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.5300 mm, 167.7400 mm): Pad 2 [GND] of C20 on SIG_TOP
+    @(99.2100 mm, 167.7400 mm): Pad 2 [GND] of C19 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.5300 mm, 167.7400 mm): Pad 2 [GND] of C20 on SIG_TOP
+    @(103.3950 mm, 157.5500 mm): Pad 2 [GND] of C39 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.4125 mm, 107.6000 mm): Pad 2 [GND] of U3 on SIG_TOP
+    @(109.0125 mm, 107.6000 mm): Pad 2 [GND] of U4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(105.8500 mm, 101.4600 mm): Pad 2 [GND] of C27 on SIG_TOP
+    @(102.5300 mm, 101.4600 mm): Pad 2 [GND] of C26 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(105.8500 mm, 120.3600 mm): Pad 2 [GND] of C4 on SIG_TOP
+    @(102.5300 mm, 120.3600 mm): Pad 2 [GND] of C3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(105.8500 mm, 120.3600 mm): Pad 2 [GND] of C4 on SIG_TOP
+    @(109.1700 mm, 120.3600 mm): Pad 2 [GND] of C5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.7150 mm, 147.0900 mm): Pad 2 [GND] of C40 on SIG_TOP
+    @(102.5300 mm, 146.8200 mm): Pad 2 [GND] of C17 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.1700 mm, 101.4600 mm): Pad 2 [GND] of C28 on SIG_TOP
+    @(105.8500 mm, 101.4600 mm): Pad 2 [GND] of C27 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.1700 mm, 120.3600 mm): Pad 2 [GND] of C5 on SIG_TOP
+    @(112.4900 mm, 120.3600 mm): Pad 2 [GND] of C6 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.1700 mm, 167.7400 mm): Pad 2 [GND] of C31 on SIG_TOP
+    @(105.8500 mm, 167.7400 mm): Pad 2 [GND] of C21 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112.4900 mm, 101.4600 mm): Pad 2 [GND] of C29 on SIG_TOP
+    @(109.1700 mm, 101.4600 mm): Pad 2 [GND] of C28 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112.4900 mm, 120.3600 mm): Pad 2 [GND] of C6 on SIG_TOP
+    @(115.8100 mm, 120.3600 mm): Pad 2 [GND] of C7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112.4900 mm, 167.7400 mm): Pad 2 [GND] of C47 on SIG_TOP
+    @(109.1700 mm, 167.7400 mm): Pad 2 [GND] of C31 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.6125 mm, 107.6000 mm): Pad 2 [GND] of U5 on SIG_TOP
+    @(109.0125 mm, 107.6000 mm): Pad 2 [GND] of U4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.8100 mm, 101.4600 mm): Pad 2 [GND] of C30 on SIG_TOP
+    @(112.4900 mm, 101.4600 mm): Pad 2 [GND] of C29 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.8100 mm, 101.4600 mm): Pad 2 [GND] of C30 on SIG_TOP
+    @(119.9950 mm, 101.7300 mm): Pad 2 [GND] of C35 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.8100 mm, 167.7400 mm): Pad 2 [GND] of C48 on SIG_TOP
+    @(112.4900 mm, 167.7400 mm): Pad 2 [GND] of C47 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.1300 mm, 120.3600 mm): Pad 2 [GND] of C8 on SIG_TOP
+    @(122.4500 mm, 120.3600 mm): Pad 2 [GND] of C9 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.1300 mm, 120.3600 mm): Pad 2 [GND] of C8 on SIG_TOP
+    @(115.8100 mm, 120.3600 mm): Pad 2 [GND] of C7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(119.9950 mm, 101.7300 mm): Pad 2 [GND] of C35 on SIG_TOP
+    @(124.4550 mm, 101.7300 mm): Pad 2 [GND] of C36 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.2125 mm, 107.6000 mm): Pad 2 [GND] of U6 on SIG_TOP
+    @(114.6125 mm, 107.6000 mm): Pad 2 [GND] of U5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.2125 mm, 107.6000 mm): Pad 2 [GND] of U6 on SIG_TOP
+    @(125.8000 mm, 106.9000 mm): Pad 1 [GND] of U7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.4500 mm, 120.3600 mm): Pad 2 [GND] of C9 on SIG_TOP
+    @(125.7700 mm, 120.3600 mm): Pad 2 [GND] of C10 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.8900 mm, 169.1300 mm): Pad 8 [GND] of J3 on SIG_TOP
+    @(127.3900 mm, 169.1300 mm): Pad 13 [GND] of J3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.8900 mm, 169.1300 mm): Pad 8 [GND] of J3 on SIG_TOP
+    @(115.8100 mm, 167.7400 mm): Pad 2 [GND] of C48 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(124.4550 mm, 101.7300 mm): Pad 2 [GND] of C36 on SIG_TOP
+    @(128.9150 mm, 101.7300 mm): Pad 2 [GND] of C37 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(124.4550 mm, 101.7300 mm): Pad 2 [GND] of C36 on SIG_TOP
+    @(125.8000 mm, 106.9000 mm): Pad 1 [GND] of U7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.7700 mm, 120.3600 mm): Pad 2 [GND] of C10 on SIG_TOP
+    @(129.0900 mm, 120.3600 mm): Pad 2 [GND] of C11 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.3900 mm, 169.1300 mm): Pad 13 [GND] of J3 on SIG_TOP
+    @(131.1325 mm, 169.9300 mm): Pad 2 [GND] of Q1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.9150 mm, 101.7300 mm): Pad 2 [GND] of C37 on SIG_TOP
+    @(133.3750 mm, 101.7300 mm): Pad 2 [GND] of C38 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.4100 mm, 120.3600 mm): Pad 2 [GND] of C22 on SIG_TOP
+    @(135.7300 mm, 120.3600 mm): Pad 2 [GND] of C23 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.4100 mm, 120.3600 mm): Pad 2 [GND] of C22 on SIG_TOP
+    @(129.0900 mm, 120.3600 mm): Pad 2 [GND] of C11 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.4100 mm, 120.3600 mm): Pad 2 [GND] of C22 on SIG_TOP
+    @(132.4125 mm, 107.6000 mm): Pad 2 [GND] of U8 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.4125 mm, 107.6000 mm): Pad 2 [GND] of U8 on SIG_TOP
+    @(133.3750 mm, 101.7300 mm): Pad 2 [GND] of C38 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.3750 mm, 101.7300 mm): Pad 2 [GND] of C38 on SIG_TOP
+    @(137.8350 mm, 101.7300 mm): Pad 2 [GND] of C41 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.4925 mm, 169.9300 mm): Pad 2 [GND] of Q2 on SIG_TOP
+    @(131.1325 mm, 169.9300 mm): Pad 2 [GND] of Q1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.4925 mm, 169.9300 mm): Pad 2 [GND] of Q2 on SIG_TOP
+    @(142.3000 mm, 167.7500 mm): Pad 2 [GND] of R15 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.0500 mm, 120.3600 mm): Pad 2 [GND] of C24 on SIG_TOP
+    @(135.7300 mm, 120.3600 mm): Pad 2 [GND] of C23 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.0500 mm, 120.3600 mm): Pad 2 [GND] of C24 on SIG_TOP
+    @(143.2350 mm, 120.6300 mm): Pad 2 [GND] of C32 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.6600 mm, 167.7500 mm): Pad 2 [GND] of R16 on SIG_TOP
+    @(142.3000 mm, 167.7500 mm): Pad 2 [GND] of R15 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.6600 mm, 167.7500 mm): Pad 2 [GND] of R16 on SIG_TOP
+    @(168.4200 mm, 167.7500 mm): Pad 2 [GND] of R35 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.6950 mm, 120.6300 mm): Pad 2 [GND] of C33 on SIG_TOP
+    @(143.2350 mm, 120.6300 mm): Pad 2 [GND] of C32 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(152.1550 mm, 120.6300 mm): Pad 2 [GND] of C34 on SIG_TOP
+    @(147.6950 mm, 120.6300 mm): Pad 2 [GND] of C33 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155.7500 mm, 120.3600 mm): Pad 2 [GND] of C42 on SIG_TOP
+    @(159.0700 mm, 120.3600 mm): Pad 2 [GND] of C43 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155.7500 mm, 120.3600 mm): Pad 2 [GND] of C42 on SIG_TOP
+    @(152.1550 mm, 120.6300 mm): Pad 2 [GND] of C34 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.0700 mm, 120.3600 mm): Pad 2 [GND] of C43 on SIG_TOP
+    @(162.3900 mm, 120.3600 mm): Pad 2 [GND] of C44 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(165.7100 mm, 120.3600 mm): Pad 2 [GND] of C45 on SIG_TOP
+    @(162.3900 mm, 120.3600 mm): Pad 2 [GND] of C44 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.4200 mm, 167.7500 mm): Pad 2 [GND] of R35 on SIG_TOP
+    @(178.2900 mm, 169.7000 mm): Pad 2 [GND] of SW2 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(172.4725 mm, 103.6500 mm): Pad 2 [GND] of Q5 on SIG_TOP
+    @(178.2800 mm, 101.4700 mm): Pad 2 [GND] of R6 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(173.6500 mm, 126.1200 mm): PTH pad 5 [GND] of J5
+    @(165.7100 mm, 120.3600 mm): Pad 2 [GND] of C45 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(178.1400 mm, 120.3700 mm): Pad 2 [GND] of R1 on SIG_TOP
+    @(173.6500 mm, 126.1200 mm): PTH pad 5 [GND] of J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(178.1400 mm, 120.3700 mm): Pad 2 [GND] of R1 on SIG_TOP
+    @(188.0100 mm, 122.3200 mm): Pad 2 [GND] of SW7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(178.1400 mm, 120.3700 mm): Pad 2 [GND] of R1 on SIG_TOP
+    @(172.4725 mm, 103.6500 mm): Pad 2 [GND] of Q5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(178.2800 mm, 101.4700 mm): Pad 2 [GND] of R6 on SIG_TOP
+    @(181.6400 mm, 101.4700 mm): Pad 2 [GND] of R7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(178.2900 mm, 169.7000 mm): Pad 2 [GND] of SW2 on SIG_TOP
+    @(181.8900 mm, 169.7000 mm): Pad 2 [GND] of SW2 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.8900 mm, 169.7000 mm): Pad 2 [GND] of SW2 on SIG_TOP
+    @(185.2900 mm, 169.7000 mm): Pad 2 [GND] of SW3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(185.0000 mm, 101.4700 mm): Pad 2 [GND] of R8 on SIG_TOP
+    @(188.3600 mm, 101.4700 mm): Pad 2 [GND] of R14 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(185.0000 mm, 101.4700 mm): Pad 2 [GND] of R8 on SIG_TOP
+    @(181.6400 mm, 101.4700 mm): Pad 2 [GND] of R7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.0100 mm, 122.3200 mm): Pad 2 [GND] of SW7 on SIG_TOP
+    @(191.6100 mm, 122.3200 mm): Pad 2 [GND] of SW7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.8900 mm, 169.7000 mm): Pad 2 [GND] of SW3 on SIG_TOP
+    @(185.2900 mm, 169.7000 mm): Pad 2 [GND] of SW3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.6100 mm, 122.3200 mm): Pad 2 [GND] of SW7 on SIG_TOP
+    @(203.1150 mm, 127.1300 mm): Pad 10 [GND] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.7200 mm, 101.4700 mm): Pad 2 [GND] of R17 on SIG_TOP
+    @(188.3600 mm, 101.4700 mm): Pad 2 [GND] of R14 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.7200 mm, 101.4700 mm): Pad 2 [GND] of R17 on SIG_TOP
+    @(198.4400 mm, 101.4700 mm): Pad 2 [GND] of R19 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.2900 mm, 169.7000 mm): Pad 2 [GND] of SW4 on SIG_TOP
+    @(188.8900 mm, 169.7000 mm): Pad 2 [GND] of SW3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.2900 mm, 169.7000 mm): Pad 2 [GND] of SW4 on SIG_TOP
+    @(195.8900 mm, 169.7000 mm): Pad 2 [GND] of SW4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.2900 mm, 169.7000 mm): Pad 2 [GND] of SW5 on SIG_TOP
+    @(195.8900 mm, 169.7000 mm): Pad 2 [GND] of SW4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(199.2900 mm, 169.7000 mm): Pad 2 [GND] of SW5 on SIG_TOP
+    @(202.8900 mm, 169.7000 mm): Pad 2 [GND] of SW5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.1150 mm, 127.1300 mm): Pad 10 [GND] of U1 on SIG_TOP
+    @(203.1150 mm, 131.6300 mm): Pad 19 [GND] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.1150 mm, 127.1300 mm): Pad 10 [GND] of U1 on SIG_TOP
+    @(205.2900 mm, 120.9550 mm): Pad 99 [GND] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.7900 mm, 136.3050 mm): Pad 26 [GND] of U1 on SIG_TOP
+    @(203.1150 mm, 131.6300 mm): Pad 19 [GND] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.7900 mm, 136.3050 mm): Pad 26 [GND] of U1 on SIG_TOP
+    @(216.2900 mm, 136.3050 mm): Pad 49 [GND] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(215.2400 mm, 101.4700 mm): Pad 2 [GND] of R32 on SIG_TOP
+    @(198.4400 mm, 101.4700 mm): Pad 2 [GND] of R19 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(216.2900 mm, 136.3050 mm): Pad 49 [GND] of U1 on SIG_TOP
+    @(218.4650 mm, 123.1300 mm): Pad 74 [GND] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.3075 mm, 101.7300 mm): Pad 2 [Net-(D2-A)] of D2 on SIG_TOP
+    @(200.7800 mm, 101.4700 mm): Pad 1 [Net-(D2-A)] of R20 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.4125 mm, 106.6500 mm): Pad 1 [Net-(D2-K)] of U3 on SIG_TOP
+    @(140.7325 mm, 101.7300 mm): Pad 1 [Net-(D2-K)] of D2 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.6900 mm, 169.1300 mm): Pad 12 [Net-(J3-LEDA)] of J3 on SIG_TOP
+    @(154.9550 mm, 168.0100 mm): Pad 1 [Net-(J3-LEDA)] of R25 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.9900 mm, 169.1300 mm): Pad 11 [Net-(J3-LEDK)] of J3 on SIG_TOP
+    @(138.3675 mm, 168.9800 mm): Pad 3 [Net-(J3-LEDK)] of Q2 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.2800 mm, 167.7500 mm): Pad 1 [Net-(Q1-G)] of R15 on SIG_TOP
+    @(131.1325 mm, 168.0300 mm): Pad 1 [Net-(Q1-G)] of Q1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.0200 mm, 167.7500 mm): Pad 2 [Net-(Q1-G)] of R21 on SIG_TOP
+    @(141.2800 mm, 167.7500 mm): Pad 1 [Net-(Q1-G)] of R15 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(144.6400 mm, 167.7500 mm): Pad 1 [Net-(Q2-G)] of R16 on SIG_TOP
+    @(136.4925 mm, 168.0300 mm): Pad 1 [Net-(Q2-G)] of Q2 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(152.3800 mm, 167.7500 mm): Pad 2 [Net-(Q2-G)] of R22 on SIG_TOP
+    @(144.6400 mm, 167.7500 mm): Pad 1 [Net-(Q2-G)] of R16 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.9875 mm, 102.7000 mm): Pad 3 [Net-(Q4-D)] of Q4 on SIG_TOP
+    @(194.0600 mm, 101.4700 mm): Pad 1 [Net-(Q4-D)] of R18 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.1125 mm, 101.7500 mm): Pad 1 [Net-(Q4-G)] of Q4 on SIG_TOP
+    @(174.3475 mm, 102.7000 mm): Pad 3 [Net-(Q4-G)] of Q5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(174.3475 mm, 102.7000 mm): Pad 3 [Net-(Q4-G)] of Q5 on SIG_TOP
+    @(208.5200 mm, 101.4700 mm): Pad 2 [Net-(Q4-G)] of R30 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(211.8800 mm, 101.4700 mm): Pad 2 [Net-(Q5-G)] of R31 on SIG_TOP
+    @(172.4725 mm, 101.7500 mm): Pad 1 [Net-(Q5-G)] of Q5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(214.2200 mm, 101.4700 mm): Pad 1 [Net-(Q5-G)] of R32 on SIG_TOP
+    @(211.8800 mm, 101.4700 mm): Pad 2 [Net-(Q5-G)] of R31 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.4300 mm, 120.3600 mm): Pad 1 [Net-(U1B-PC14/RCC_OSC32_IN)] of C44 on SIG_TOP
+    @(203.1150 mm, 126.1300 mm): Pad 8 [Net-(U1B-PC14/RCC_OSC32_IN)] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(164.7500 mm, 120.3600 mm): Pad 1 [Net-(U1B-PC15/RCC_OSC32_OUT)] of C45 on SIG_TOP
+    @(203.1150 mm, 126.6300 mm): Pad 9 [Net-(U1B-PC15/RCC_OSC32_OUT)] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(154.7900 mm, 120.3600 mm): Pad 1 [Net-(U1B-PH0/RCC_OSC_IN)] of C42 on SIG_TOP
+    @(203.1150 mm, 128.1300 mm): Pad 12 [Net-(U1B-PH0/RCC_OSC_IN)] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(158.1100 mm, 120.3600 mm): Pad 1 [Net-(U1B-PH1/RCC_OSC_OUT)] of C43 on SIG_TOP
+    @(203.1150 mm, 128.6300 mm): Pad 13 [Net-(U1B-PH1/RCC_OSC_OUT)] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(105.6875 mm, 106.6500 mm): Pad 5 [Net-(U3-PROG)] of U3 on SIG_TOP
+    @(183.9800 mm, 101.4700 mm): Pad 1 [Net-(U3-PROG)] of R8 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.0125 mm, 108.5500 mm): Pad 3 [PWR_EN] of U4 on SIG_TOP
+    @(100.8500 mm, 181.5800 mm): Pad 1 [PWR_EN] of TP13 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(158.2675 mm, 102.7000 mm): Pad 3 [PWR_EN] of D5 on SIG_TOP
+    @(109.0125 mm, 108.5500 mm): Pad 3 [PWR_EN] of U4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.3400 mm, 101.4700 mm): Pad 1 [PWR_EN] of R14 on SIG_TOP
+    @(158.2675 mm, 102.7000 mm): Pad 3 [PWR_EN] of D5 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(218.6000 mm, 101.4700 mm): Pad 2 [PWR_EN] of R33 on SIG_TOP
+    @(187.3400 mm, 101.4700 mm): Pad 1 [PWR_EN] of R14 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(156.3925 mm, 103.6500 mm): Pad 2 [PWR_HOLD] of D5 on SIG_TOP
+    @(206.2900 mm, 136.3050 mm): Pad 29 [PWR_HOLD] of U1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(156.3925 mm, 101.7500 mm): Pad 1 [PWR_KEY] of D5 on SIG_TOP
+    @(164.0400 mm, 167.7500 mm): Pad 1 [PWR_KEY] of R34 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(164.0400 mm, 167.7500 mm): Pad 1 [PWR_KEY] of R34 on SIG_TOP
+    @(171.2900 mm, 169.7000 mm): Pad 2 [PWR_KEY] of SW1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.2900 mm, 169.7000 mm): Pad 2 [PWR_KEY] of SW1 on SIG_TOP
+    @(174.8900 mm, 169.7000 mm): Pad 2 [PWR_KEY] of SW1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.6875 mm, 108.5500 mm): Pad 4 [USB_DM] of U8 on SIG_TOP
+    @(132.4125 mm, 108.5500 mm): Pad 3 [USB_DM] of U8 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(218.4650 mm, 125.1300 mm): Pad 70 [USB_DM] of U1 on SIG_TOP
+    @(134.6875 mm, 108.5500 mm): Pad 4 [USB_DM] of U8 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.6875 mm, 106.6500 mm): Pad 6 [USB_DP] of U8 on SIG_TOP
+    @(132.4125 mm, 106.6500 mm): Pad 1 [USB_DP] of U8 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(218.4650 mm, 124.6300 mm): Pad 71 [USB_DP] of U1 on SIG_TOP
+    @(134.6875 mm, 106.6500 mm): Pad 6 [USB_DP] of U8 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.9050 mm, 101.7300 mm): Pad 1 [VBAT_CELL] of C36 on SIG_TOP
+    @(103.4125 mm, 108.5500 mm): Pad 3 [VBAT_CELL] of U3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.9050 mm, 101.7300 mm): Pad 1 [VBAT_CELL] of C36 on SIG_TOP
+    @(163.6275 mm, 102.7000 mm): Pad 3 [VBAT_CELL] of Q3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.6275 mm, 102.7000 mm): Pad 3 [VBAT_CELL] of Q3 on SIG_TOP
+    @(167.1125 mm, 103.6500 mm): Pad 2 [VBAT_CELL] of Q4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.1125 mm, 103.6500 mm): Pad 2 [VBAT_CELL] of Q4 on SIG_TOP
+    @(207.5000 mm, 101.4700 mm): Pad 1 [VBAT_CELL] of R30 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(225.7700 mm, 102.2500 mm): Pad 1 [VBAT_CELL] of TP2 on SIG_TOP
+    @(207.5000 mm, 101.4700 mm): Pad 1 [VBAT_CELL] of R30 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(95.7500 mm, 107.1500 mm): Pad 1 [VBAT_MCU] of TP7 on SIG_TOP
+    @(124.8100 mm, 120.3600 mm): Pad 1 [VBAT_MCU] of C10 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(124.8100 mm, 120.3600 mm): Pad 1 [VBAT_MCU] of C10 on SIG_TOP
+    @(151.2500 mm, 101.9500 mm): Pad 1 [VBAT_MCU] of D4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(203.1150 mm, 125.1300 mm): Pad 6 [VBAT_MCU] of U1 on SIG_TOP
+    @(205.1600 mm, 101.4700 mm): Pad 2 [VBAT_MCU] of R29 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(205.1600 mm, 101.4700 mm): Pad 2 [VBAT_MCU] of R29 on SIG_TOP
+    @(151.2500 mm, 101.9500 mm): Pad 1 [VBAT_MCU] of D4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.4450 mm, 101.7300 mm): Pad 1 [VBUS] of C35 on SIG_TOP
+    @(105.6875 mm, 108.5500 mm): Pad 4 [VBUS] of U3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.4450 mm, 101.7300 mm): Pad 1 [VBUS] of C35 on SIG_TOP
+    @(134.6875 mm, 107.6000 mm): Pad 5 [VBUS] of U8 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.5000 mm, 102.1500 mm): Pad 2 [VBUS] of D3 on SIG_TOP
+    @(134.6875 mm, 107.6000 mm): Pad 5 [VBUS] of U8 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.7525 mm, 101.7500 mm): Pad 1 [VBUS] of Q3 on SIG_TOP
+    @(148.5000 mm, 102.1500 mm): Pad 2 [VBUS] of D3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.7000 mm, 101.4700 mm): Pad 1 [VBUS] of R17 on SIG_TOP
+    @(161.7525 mm, 101.7500 mm): Pad 1 [VBUS] of Q3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(201.8000 mm, 101.4700 mm): Pad 2 [VBUS] of R20 on SIG_TOP
+    @(190.7000 mm, 101.4700 mm): Pad 1 [VBUS] of R17 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(221.7700 mm, 102.2500 mm): Pad 1 [VBUS] of TP1 on SIG_TOP
+    @(201.8000 mm, 101.4700 mm): Pad 2 [VBUS] of R20 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.5300 mm, 101.4600 mm): Pad 1 [VSYS] of C29 on SIG_TOP
+    @(109.0125 mm, 106.6500 mm): Pad 1 [VSYS] of U4 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.8500 mm, 101.4600 mm): Pad 1 [VSYS] of C30 on SIG_TOP
+    @(111.5300 mm, 101.4600 mm): Pad 1 [VSYS] of C29 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.3650 mm, 101.7300 mm): Pad 1 [VSYS] of C37 on SIG_TOP
+    @(125.8875 mm, 108.4000 mm): Pad 2 [VSYS] of U7 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.3650 mm, 101.7300 mm): Pad 1 [VSYS] of C37 on SIG_TOP
+    @(114.8500 mm, 101.4600 mm): Pad 1 [VSYS] of C30 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.2000 mm, 102.1500 mm): Pad 1 [VSYS] of D3 on SIG_TOP
+    @(127.3650 mm, 101.7300 mm): Pad 1 [VSYS] of C37 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.5275 mm, 168.2300 mm): Pad 1 [VSYS] of R26 on SIG_TOP
+    @(171.2900 mm, 168.2600 mm): Pad 1 [VSYS] of SW1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.5275 mm, 168.2300 mm): Pad 1 [VSYS] of R26 on SIG_TOP
+    @(95.7700 mm, 181.5800 mm): Pad 1 [VSYS] of TP11 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.7525 mm, 103.6500 mm): Pad 2 [VSYS] of Q3 on SIG_TOP
+    @(145.2000 mm, 102.1500 mm): Pad 1 [VSYS] of D3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.7525 mm, 103.6500 mm): Pad 2 [VSYS] of Q3 on SIG_TOP
+    @(159.5275 mm, 168.2300 mm): Pad 1 [VSYS] of R26 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.2900 mm, 168.2600 mm): Pad 1 [VSYS] of SW1 on SIG_TOP
+    @(174.8900 mm, 168.2600 mm): Pad 1 [VSYS] of SW1 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(217.5800 mm, 101.4700 mm): Pad 1 [VSYS] of R33 on SIG_TOP
+    @(161.7525 mm, 103.6500 mm): Pad 2 [VSYS] of Q3 on SIG_TOP
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(229.7700 mm, 102.2500 mm): Pad 1 [VSYS] of TP3 on SIG_TOP
+    @(217.5800 mm, 101.4700 mm): Pad 1 [VSYS] of R33 on SIG_TOP
 
-** Found 0 Footprint errors **
+** Found 9 Footprint errors **
+[missing_footprint]: Missing footprint C46 (Supercap 0.1F (DNP))
+    Local override; warning
+[missing_footprint]: Missing footprint J1 (USB-C 16pin)
+    Local override; warning
+[missing_footprint]: Missing footprint J6 (LiPo 300mAh)
+    Local override; warning
+[missing_footprint]: Missing footprint Y1 (25MHz)
+    Local override; warning
+[missing_footprint]: Missing footprint Y2 (32.768kHz)
+    Local override; warning
+[missing_footprint]: Missing footprint J2 (FPC 24pin 0.5mm (OV2640))
+    Local override; warning
+[missing_footprint]: Missing footprint J4 (microSD socket)
+    Local override; warning
+[missing_footprint]: Missing footprint U2 (W25Q64JVSSIQ)
+    Local override; warning
+[missing_footprint]: Missing footprint D1 (LED trắng)
+    Local override; warning
 
 ** Ignored checks **
     - Footprint has no courtyard defined
