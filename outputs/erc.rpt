@@ -1,7 +1,118 @@
-ERC report (2026-12-24T14:48:40, Encoding UTF8)
-Report includes: Errors
+ERC report (2026-12-25T12:38:58, Encoding UTF8)
+Report includes: Errors, Warnings
 
 ***** Sheet /
+[lib_symbol_mismatch]: Symbol 'MCP73831-2-OT' doesn't match copy in library 'Battery_Management'
+    ; warning
+    @(189.23 mm, 78.74 mm): Symbol U3 [MCP73831-2-OT]
+[lib_symbol_mismatch]: Symbol 'STM32H750VBTx_Split' doesn't match copy in library 'cam-charm'
+    ; warning
+    @(104.14 mm, 86.36 mm): Symbol U1 [STM32H750VBTx_Split]
+[lib_symbol_mismatch]: Symbol 'STM32H750VBTx_Split' doesn't match copy in library 'cam-charm'
+    ; warning
+    @(308.61 mm, 86.36 mm): Symbol U1 [STM32H750VBTx_Split]
+[lib_symbol_mismatch]: Symbol 'STM32H750VBTx_Split' doesn't match copy in library 'cam-charm'
+    ; warning
+    @(379.73 mm, 95.25 mm): Symbol U1 [STM32H750VBTx_Split]
+[lib_symbol_mismatch]: Symbol 'STM32H750VBTx_Split' doesn't match copy in library 'cam-charm'
+    ; warning
+    @(71.12 mm, 63.50 mm): Symbol U1 [STM32H750VBTx_Split]
+[lib_symbol_mismatch]: Symbol 'OV2640_FPC24' doesn't match copy in library 'cam-charm'
+    ; warning
+    @(195.58 mm, 68.58 mm): Symbol J2 [OV2640_FPC24]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(347.98 mm, 53.34 mm): Vertical Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(363.22 mm, 53.34 mm): Vertical Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(378.46 mm, 53.34 mm): Vertical Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(393.70 mm, 53.34 mm): Vertical Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(105.41 mm, 162.56 mm): Horizontal Wire, length 13.97 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(105.41 mm, 165.10 mm): Horizontal Wire, length 13.97 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(105.41 mm, 167.64 mm): Horizontal Wire, length 13.97 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(105.41 mm, 170.18 mm): Horizontal Wire, length 13.97 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(105.41 mm, 172.72 mm): Horizontal Wire, length 13.97 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(105.41 mm, 175.26 mm): Horizontal Wire, length 13.97 mm
+[lib_symbol_mismatch]: Symbol 'STM32H750VBTx_Split' doesn't match copy in library 'cam-charm'
+    ; warning
+    @(149.86 mm, 172.72 mm): Symbol U1 [STM32H750VBTx_Split]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(172.72 mm, 165.10 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(172.72 mm, 167.64 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(172.72 mm, 170.18 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(172.72 mm, 172.72 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(172.72 mm, 175.26 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(172.72 mm, 180.34 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(194.31 mm, 162.56 mm): Horizontal Wire, length 7.62 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(240.03 mm, 123.19 mm): Vertical Wire, length 6.35 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(255.27 mm, 123.19 mm): Vertical Wire, length 6.35 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(270.51 mm, 123.19 mm): Vertical Wire, length 6.35 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(285.75 mm, 123.19 mm): Vertical Wire, length 6.35 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(300.99 mm, 123.19 mm): Vertical Wire, length 6.35 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(303.53 mm, 149.86 mm): Horizontal Wire, length 12.70 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(306.07 mm, 132.08 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(306.07 mm, 137.16 mm): Horizontal Wire, length 10.16 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(307.34 mm, 127.00 mm): Horizontal Wire, length 8.89 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(307.34 mm, 129.54 mm): Horizontal Wire, length 8.89 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(307.34 mm, 142.24 mm): Horizontal Wire, length 8.89 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(307.34 mm, 144.78 mm): Horizontal Wire, length 8.89 mm
+[lib_symbol_mismatch]: Symbol 'STM32H750VBTx_Split' doesn't match copy in library 'cam-charm'
+    ; warning
+    @(71.12 mm, 148.59 mm): Symbol U1 [STM32H750VBTx_Split]
 
 ***** Sheet /power/
 
@@ -13,7 +124,7 @@ Report includes: Errors
 
 ***** Sheet /ui/
 
- ** ERC messages: 0  Errors 0  Warnings 0
+ ** ERC messages: 37  Errors 0  Warnings 37
 
  ** Ignored checks:
     - Global label only appears once in the schematic

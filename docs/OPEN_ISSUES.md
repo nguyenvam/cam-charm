@@ -22,7 +22,7 @@ Trạng thái (2026-12-24, bản sửa 4 — xem mục G): schematic 5 sheet, MC
 | SW1–SW5 | Nút nhấn cạnh Panasonic EVQ-P7C (`Button_Switch_SMD:SW_SPST_EVQP7C`, 3.5 × 2.9 mm) | Đối chiếu với ảnh mẫu / vỏ. Nếu ảnh mẫu là loại khác (vd. Alps SKRT, TS-026 3×6) thì báo để đổi footprint. |
 | SW6 | Slide switch | Mã + footprint. Đang dùng SPDT: chân 2 (chung) = PWR_EN, chân 1 = VSYS, chân 3 bỏ trống. |
 | J1 | USB-C 16 chân | Mã chính xác (vd. loại SMD mid-mount để giảm độ cao). SHIELD đang nối thẳng GND. |
-| J2 | FPC 24 chân 0.5mm | Tiếp xúc trên/dưới, và **đối chiếu thứ tự chân module OV2640** (symbol `cam-charm:OV2640_FPC24` vẽ theo mục 4). |
+| J2 | FPC 24 chân 0.5mm | ✅ Chọn LCSC **C3250121** (KH-FPC0.5-H1.0SMT-24P-QCHF, cao 1.0 mm, tiếp điểm 2 mặt). Footprint `cam-charm:FPC-SMD_24P-P0.50_KH-…` lấy từ EasyEDA (easyeda2kicad), tai giữ = pad 25/26. **Lưu ý:** 2 mặt ≠ cắm chiều nào cũng được — lật cáp thì chân 1↔24 đảo. Đánh dấu mặt cắm trên silkscreen theo module thật. |
 | J3 | LCD 0.96" ST7735S 13 chân | **Đã có bản vẽ:** QDtech TFT0961 ([datasheet](https://www.lcdwiki.com/res/MSP0961/TFT0961-SPEC.pdf), [schematic module mẫu](https://www.lcdwiki.com/res/MSP0961/0.96inch_IPS_Schematic.pdf)). Chân: 1 TP0 · 2 TP1 · 3 SDA · 4 SCL · 5 RS(DC) · 6 RESET · 7 CS · 8 GND · 9 IM1 · 10 VCC · 11 LEDK · 12 LEDA · 13 GND, bước 0.7mm. Symbol `cam-charm:LCD_TFT0961_13P` + footprint `cam-charm:LCD_TFT0961_13P_P0.7mm` (tự vẽ, in 1:1 so FPC thật trước khi đặt mạch). Cần xác nhận LCD bạn mua đúng là loại này (in chữ trên FPC). |
 | J4 | microSD socket | Mã hàng. Đang dùng `Micro_SD_Card_Det1` (1 chân DET → PD4, cần pull-up nội). Xác nhận chân detect thường mở / thường đóng, nối GND hay shield. |
 | J6 | Pad pin 2 chân | Footprint pad (kích thước theo dây pin). |
@@ -36,7 +36,7 @@ Trạng thái (2026-12-24, bản sửa 4 — xem mục G): schematic 5 sheet, MC
 
 1. ~~Test point~~ — ĐÃ THÊM (2026-12-23): TP1 VSYS, TP2 3V3, TP3 2V8_CAM, TP4 DVDD_CAM, TP5 VCAP1, TP6 VCAP2, TP7 GND (pad SMD Ø1.5mm, đã thêm vào BOM).
 2. ~~Pull-up QSPI_NCS~~ — ĐÃ THÊM: R28 10k từ QSPI_NCS lên 3V3 (gộp vào dòng 10k trong BOM).
-3. AP2112K: VSYS khi chạy pin 3.0–4.2V, dropout ~250mV@600mA → 3V3 tụt khi pin < ~3.6V. Chấp nhận được?
+3. ~~AP2112K dropout / nhiệt~~ — ĐÃ ĐỔI (2026-12-24): U4 = buck TLV62569 2 A, 100% duty → 3V3 giữ tới VSYS ≈ 3.4 V.
 4. HT7533-1 cấp VBAT của MCU luôn có điện từ pin (≈2.5µA) + cầu chia 1M/1M (≈2µA): dòng rò khi tắt máy ~5µA.
 5. Chân EN của U4 nối VSYS qua công tắc: nếu lắp nhầm pin rời thì EN thả nổi → đã có R14 100k kéo xuống, OK.
 
@@ -54,7 +54,7 @@ Trạng thái (2026-12-24, bản sửa 4 — xem mục G): schematic 5 sheet, MC
 | F9 | Nguồn mềm: SW1 nối VSYS → PWR_KEY; D5 BAT54C (OR) đưa PWR_KEY hoặc PWR_HOLD vào EN của U4; R14 kéo EN xuống. MCU đọc nút qua R34 47k / R35 100k (PA3 ≤ 3.2 V). R33 0R DNP = cầu "luôn bật" khi debug. | Debug bằng ST-Link: reset làm PA5 thả → mất nguồn, trừ khi giữ nút / hàn R33 / có USB-C + giữ nút. |
 | F10 | Test point đánh số liên tục: TP1 VBUS → TP2 VBAT_CELL → TP3 VSYS → TP4 3V3 → TP5 2V8_CAM → TP6 DVDD_CAM → TP7 VBAT_MCU → TP8/TP9 VCAP → TP10 GND. Cụm pogo nạp mạch TP11–TP17: VSYS, GND, PWR_EN, 3V3, SWDIO, SWCLK, NRST. | Jig: cấp VSYS 3.7–4.2 V + kéo PWR_EN lên → nạp SWD. |
 | F11 | PCB: viền 55 × 21.5 mm R2.5 (vỏ CharmCam 58 × 24.5). Khung SMT: rail 5 mm, khe phay 2 mm, 4 tab mouse-bite (x = 8 mm từ hai đầu, cạnh trên + dưới), 3 fiducial 1 mm, 4 lỗ định vị 1.152 mm (chuẩn JLC). Vùng đổ GND (In1) / 3V3 (In2) theo viền board. | Dời tab nếu trùng nút POWER/SHUTTER ở cạnh trên. Muốn ghép nhiều board / panel ≥ 70 × 70 cho SMT: làm sau khi layout (KiKit). |
-| F7 | Camera: tên chân symbol = tên sensor (Y2..Y9, SIO_C...). Link đối chiếu: [Espressif Camera_OV2640.pdf](https://dl.espressif.com/dl/schematics/Camera_OV2640.pdf) — đánh số ngược: chân n ở đây = chân 25−n ở đó. | Kiểm tra theo module thật + chiều connector FPC. |
+| F7 | Camera: chân J2 đặt tên theo **WeAct V12 trang 03-DCMI** (`docs/ref/STM32H7xx SchDoc V12.pdf`) — chuẩn duy nhất. Sửa 6: chân 1 STROBE (NC), 23/24 AF_VCC/AF_GND (trước ghi nhầm Y1/Y0), thêm chân 25/26 (tai giữ) → GND; sửa 8: STROBE → TP18, AGND qua FB4, DVDD qua FB3 + 10uF/100nF, DOVDD +1uF như WeAct, gán footprint (sửa 7: KH-FPC0.5-H1.0 C3250121). Bỏ tham chiếu Espressif (đánh số ngược, dễ nhầm). | Kiểm tra theo module thật + chiều connector FPC. |
 
 ## G. Thay đổi bản sửa 4 (2026-12-24)
 
@@ -66,7 +66,7 @@ Từ bản này schematic đã được **chỉnh tay trong KiCad** → sửa tr
 | G2 | DOVDD 3V3 → **2V8_CAM** (R27 0R lấy từ U5), pull-up R2–R5 lên 2V8_CAM. OV5640 chỉ cho I/O 1.8/2.8 V. | Firmware: cấu hình PD0/PD1 **open-drain** (đã có pull-up 2V8). XCLK 3.3 V qua R23 33R như WeAct. |
 | G3 | U6 RT9013-13 → **RT9013-15** (DVDD 1.5 V) như WeAct; OV2640 danh định 1.24–1.36 V → bản chỉ OV2640 lắp RT9013-13 (cùng footprint). | TP6 = 1.50 V |
 | G4 | Thêm U9 RT9013-28 → AF_2V8, **JP2** (chân 23 ↔ AF_2V8) và **JP3** (chân 24 ↔ GND), mặc định hở — như SB4/SB5 của WeAct. | Chập khi dùng OV5640-AF |
-| G5 | **PA9 = FS_VBUS**: VBUS → R36 68k / R37 100k / C51 100nF → PA9 (5.0 V → 2.98 V, luôn < VDD; PA9 là FT_u). Không cấp 5 V thẳng vì MCU có thể đang tắt khi cắm USB để sạc. | Bộ so sánh VBUS phần cứng của OTG cần mức ~5 V → tắt `vbus_sensing`, đọc PA9 bằng GPIO/EXTI rồi gọi connect/disconnect |
+| G5 | **PA9 = FS_VBUS**: VBUS → R36 68k / R37 100k / C51 100nF → PA9 (5.0 V → 2.98 V, luôn < VDD; PA9 là FT_u). Không cấp 5 V thẳng vì MCU có thể đang tắt khi cắm USB để sạc. | **Giữ VBUS sensing phần cứng** (.ioc: PA9 = `USB_OTG_FS_VBUS`). Ngưỡng B-session valid theo chuẩn OTG là 0.8–4.0 V, datasheet không ghi → bring-up: cắm USB kiểm bit `BSVLD` (`USB_OTG_FS->GOTGCTL`) lên 1, rút cáp có ngắt disconnect. Không nhận → đổi PA9 sang GPIO_EXTI9, tắt `vbus_sensing`, tự gọi `HAL_PCD_DevConnect/DevDisconnect` (không sửa phần cứng) |
 | G6 | SW6 → **JP1** (2 pad, chập nhíp + nhấn RESET để vào DFU). SW7 → **KMR2** (nút nhỏ nhấn từ trên). SW1/SW3/SW4/SW5 → **PTS810** (mặt trước). SW2 SHUTTER giữ **EVQ-P7C** (cạnh). | Cần F8 trong pcbnew để đổi footprint |
 | G8 | Pin 503450 1000 mAh: R8 5.1k → **2k** → sạc ≈ 500 mA (0.5C). MCP73831 SOT-23-5 tỏa ~0.5–0.75 W lúc pin cạn → IC tự giảm dòng khi nóng (thermal regulation); đặt U3 trên vùng đồng rộng + via. | Cổng USB 2.0 thường chỉ cho 500 mA: sạc 500 mA + máy chạy có thể vượt. Củ sạc USB-C thường ≥ 1.5 A — OK |
 | G9 | Tự bật khi cắm USB: VBUS → C52 2.2uF → nút (R38 100k xuống GND) → D6 BAT54WS → PWR_EN. Xung ≈ RC = 0.22 s đủ để MCU khởi động và đặt PA5. Dùng xung chứ không nối VBUS thẳng vào EN, để **vẫn tắt được máy khi đang sạc**. | Firmware: lệnh đầu tiên PA5 = 1; nếu FS_VBUS = 1 và không do bấm nút → màn hình sạc hoặc thả PA5 |
@@ -85,6 +85,8 @@ Kiểm toàn bộ netlist (ERC 0 lỗi, `check_netlist.py` khớp). **Không có
 | H5 | Tối ưu tùy chọn: bản chỉ dùng OV2640 có thể **DNP U9 + C49 + C50** (LDO AF chỉ cho OV5640-AF) và lắp RT9013-13 cho U6 (xem G3). |
 | H6 | Ghi chú cũ A3 (kéo lên 3V3) đã lỗi thời: R2–R5 hiện kéo lên **2V8_CAM**. |
 | H7 | Firmware: PA5 (PWR_HOLD) phải lên 1 sớm nhất có thể — xung USB-wake chỉ giữ EN ~0.2 s, nút nguồn chỉ giữ khi đang nhấn. |
+| H8 | Reset/BOR: NRST chỉ C11 100nF + SW7 (pull-up nội ~40k), **không dùng IC giám sát** kiểu MAX809 của WeAct (ngưỡng 3.08 V). Thay bằng BOR nội — mặc định BOR TẮT (chip chạy tới ~1.7 V, QSPI/SD dễ hỏng dữ liệu khi pin sụt). **Firmware/sản xuất: nạp option byte `BOR_LEV` = Level 3 (~2.7 V)** bằng CubeProgrammer hoặc `HAL_FLASHEx_OBProgram`. Đã ghi chú trên sheet MCU. |
+| H9 | **R41 0R 0402 nối tiếp PCLK** (net DCMI_PIXCLK ↔ CAM_PCLK). Lắp 0R; bring-up thấy ảnh sọc/lệch (PCLK dội) → thay 22–33R. **PCB: R41 sát J2 chân 17** (camera phát), **R23 33R sát U1 chân 67/PA8** (MCU phát XCLK). **R24 33R sát U1 chân 80/PC12** (MCU phát SD_CLK). Trở gate R21/R22/R31 100R đặt sát gate Q1/Q2/Q5. Schematic đã vẽ đúng phía (R41 trên dây J2 chân 17, R23/R24 ngay chân U1). Đi D0–D7 + PCLK lệch dài ≤ 2.5 mm, có GND liền bên dưới. |
 
 ## E. PCB (Cổng 4)
 

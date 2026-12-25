@@ -14,7 +14,7 @@
 	(lib_symbols)
 	(rectangle
 		(start 15.24 162.56)
-		(end 185.42 252.73)
+		(end 185.42 257.175)
 		(stroke
 			(width 0.3)
 			(type dash)
@@ -79,17 +79,6 @@
 			(justify left bottom)
 		)
 		(uuid "0218a7d7-536f-57e7-8dc9-fb01b2b7e695")
-	)
-	(text "Theo docs/HUONG_DAN_KICAD.md + bom/bom_h750_camera.csv. Việc còn mở: docs/state.md."
-		(exclude_from_sim no)
-		(at 195.58 181.89 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left bottom)
-		)
-		(uuid "06e42677-f11d-521f-91f5-2e021645d83f")
 	)
 	(text "TP8"
 		(exclude_from_sim no)
@@ -191,6 +180,17 @@
 		)
 		(uuid "3c7e7496-666e-584c-b0ff-4a0b190f78b3")
 	)
+	(text "STROBE camera (J2.1)"
+		(exclude_from_sim no)
+		(at 95.25 255.27 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "3cef5bc6-d9d9-5ced-87d0-f69ada97cc9e")
+	)
 	(text "TP16"
 		(exclude_from_sim no)
 		(at 19.05 246.38 0)
@@ -268,7 +268,7 @@
 		)
 		(uuid "4df180e6-e24b-553b-b595-17e39a396427")
 	)
-	(text "Camera OV2640 24p: https://dl.espressif.com/dl/schematics/Camera_OV2640.pdf"
+	(text "Camera 24p: WeAct MiniSTM32H7xx SchDoc V12 trang 03-DCMI (docs/ref/)"
 		(exclude_from_sim no)
 		(at 195.58 170.49 0)
 		(effects
@@ -546,6 +546,17 @@
 		)
 		(uuid "8852858b-85f2-51d2-bb58-82e485719da8")
 	)
+	(text "TP18"
+		(exclude_from_sim no)
+		(at 19.05 255.27 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a5dde25-6ffe-5481-bcdf-3042c7b4d178")
+	)
 	(text "pogo - nạp SWD"
 		(exclude_from_sim no)
 		(at 95.25 241.935 0)
@@ -733,16 +744,16 @@
 		)
 		(uuid "bada6d72-aa64-5579-b5f1-2cb46804532b")
 	)
-	(text "Link kiểm tra:"
+	(text "—"
 		(exclude_from_sim no)
-		(at 195.58 167.64 0)
+		(at 59.69 255.27 0)
 		(effects
 			(font
 				(size 1.5 1.5)
 			)
 			(justify left bottom)
 		)
-		(uuid "bd69e1b9-9cd5-5efa-b5ce-62f418006f0c")
+		(uuid "bfeb4662-883a-52e0-8b91-864d96b56790")
 	)
 	(text "TP10"
 		(exclude_from_sim no)
@@ -843,6 +854,17 @@
 			(justify left bottom)
 		)
 		(uuid "e5cacaec-4ab1-51e6-b68d-424b38e26f51")
+	)
+	(text "OV_STROBE"
+		(exclude_from_sim no)
+		(at 34.29 255.27 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "e662357f-d23d-565a-a472-c4d788d16379")
 	)
 	(text "Điện áp đúng"
 		(exclude_from_sim no)

@@ -24,7 +24,7 @@ Bạn giúp tôi tạo project KiCad. BOM: `bom_h750_camera.csv` (cùng thư m�
 
 - U4 EN: công tắc nối VSYS -> EN, 100k EN xuống GND. U5/U6 EN nối 3V3.
 - U3: PROG 5.1k xuống GND (~196mA). LED sạc: VBUS -> 1k -> LED -> STAT.
-- USB-C: CC1, CC2 mỗi chân 5.1k xuống GND. D+/D- qua U8 -> PA12/PA11. Không dùng VBUS sensing (tắt trong CubeMX).
+- USB-C: CC1, CC2 mỗi chân 5.1k xuống GND. D+/D- qua U8 -> PA12/PA11. VBUS sensing: PA9 qua cầu chia R36/R37 (~3.0 V), bật trong CubeMX (xem G5 trong OPEN_ISSUES).
 
 ## 3. MCU
 - Mọi VDD/VSS nối đủ. VCAP1, VCAP2: mỗi chân 2.2uF xuống GND, KHÔNG nối vào 3V3.

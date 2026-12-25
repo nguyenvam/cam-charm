@@ -2,17 +2,20 @@
 1,STM32H750VBT6,Package_QFP:LQFP-100_14x14mm_P0.5mm,MCU,symbol cam-charm:STM32H750VBTx_Split (6 units),21.5
 1,W25Q64JVSSIQ,VERIFY: SOIC-8 208mil,QSPI flash,,1
 1,MCP73831T-2ATI/OT,Package_TO_SOT_SMD:SOT-23-5,LiPo charger,,4.34
-1,AP2112K-3.3,Package_TO_SOT_SMD:SOT-23-5,3V3,,3.5
+1,TLV62569DBVR,Package_TO_SOT_SMD:SOT-23-5,3V3 buck 2A (U4),LCSC C141836,
+1,2.2uH CD53 (5.8x5.2x3.0),cam-charm:L_CD53_5.8x5.2mm,buck 3V3 (L1),thegioiic CD53 5852-2R2; tương đương Meled MSCD53-2R2MT LCSC C915182 (DCR 45mΩ Isat 3.5A); không bọc,1.14
+1,22k 1%,Resistor_SMD:R_0402_1005Metric,buck FB bottom (R40),LCSC C25768 (Basic),
+1,33pF C0G,Capacitor_SMD:C_0402_1005Metric,buck FB feed-forward (C56),LCSC C1562 (Basic),
 1,RT9013-28GB,Package_TO_SOT_SMD:SOT-23-5,CAM AVDD + DOVDD 2.8V,like WeAct,3.3
 1,RT9013-15GB,Package_TO_SOT_SMD:SOT-23-5,CAM DVDD 1.5V,like WeAct (OV5640); OV2640-only build: RT9013-13GB,3.6
 1,HT7533-1,Package_TO_SOT_SMD:SOT-89-3,VBAT/RTC,,0.35
 1,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,USB ESD,,1.5
 1,RT9013-28GB,Package_TO_SOT_SMD:SOT-23-5,CAM AF 2.8V (OV5640-AF),,0.11
-24,100nF 16V X7R,Capacitor_SMD:C_0402_1005Metric,VDD; VDDA; VREF+; VDD33USB; VBAT; NRST; FLASH; SD; LCD; CAM AVDD; CAM DVDD; CAM DOVDD; BAT_ADC; BTN shutter; BTN up; BTN down; BTN play; BTN power,,
-11,1uF 16V X5R,Capacitor_SMD:C_0402_1005Metric,VDDA; VREF+; VDD33USB; U5 in; U5 out; U6 in; U6 out; U4 in; U7 in; LCD; U9 in,,
+25,100nF 16V X7R,Capacitor_SMD:C_0402_1005Metric,VDD; VDDA; VREF+; VDD33USB; VBAT; NRST; FLASH; SD; LCD; CAM AVDD; CAM DVDD; CAM DOVDD; BAT_ADC; BTN shutter; BTN up; BTN down; BTN play; BTN power; CAM DVDD (C54),,
+11,1uF 16V X5R,Capacitor_SMD:C_0402_1005Metric,VDDA; VREF+; VDD33USB; U5 in; U5 out; U6 in; U6 out; U7 in; LCD; U9 in; CAM DOVDD (C55),,
 2,2.2uF X7R low-ESR,Capacitor_SMD:C_0603_1608Metric,VCAP1; VCAP2,,
 3,4.7uF 10V X5R,Capacitor_SMD:C_0603_1608Metric,VDD bulk; U3 in; U3 out,,
-6,10uF 10V X5R,Capacitor_SMD:C_0603_1608Metric,VSYS; 3V3; SD; CAM AVDD; U7 out; U9 out,,
+8,10uF 10V X5R,Capacitor_SMD:C_0603_1608Metric,VSYS; U4 in (C29); 3V3 (C38); SD; CAM AVDD; U7 out; U9 out; CAM DVDD (C53),,
 2,18pF C0G,Capacitor_SMD:C_0402_1005Metric,HSE,Y1 C9006 CL=12pF -> 2*(12-3)=18pF,
 2,12pF C0G,Capacitor_SMD:C_0402_1005Metric,LSE,Y2 C97605 CL=9pF -> 2*(9-3)=12pF,
 4,10k,Resistor_SMD:R_0402_1005Metric,BOOT0 pulldown; CAM_RST pullup (2V8); CAM_PWDN pullup (2V8); QSPI_NCS pullup,,
@@ -24,14 +27,14 @@
 1,47k,Resistor_SMD:R_0402_1005Metric,BTN_POWER divider top,,
 1,68k,Resistor_SMD:R_0402_1005Metric,FS_VBUS divider top (VBUS -> PA9),,
 1,0R,Resistor_SMD:R_0402_1005Metric,ALWAYS-ON jumper VSYS->EN (debug),DNP,
-2,100k 1%,Resistor_SMD:R_0402_1005Metric,BAT divider top; BAT divider bottom,switched by Q4 (was 1M/1M),
+3,100k 1%,Resistor_SMD:R_0402_1005Metric,BAT divider top; BAT divider bottom; buck FB top (R39),switched by Q4 (was 1M/1M),
 1,1k,Resistor_SMD:R_0402_1005Metric,charge LED,,
 3,100R,Resistor_SMD:R_0402_1005Metric,Q1 gate; Q2 gate; Q5 gate,,
 2,33R,Resistor_SMD:R_0402_1005Metric,XCLK series; SD CLK series,,
-1,20R,Resistor_SMD:R_0603_1608Metric,LCD backlight,TFT0961: Vf 3.0V If 15mA,
+1,20R,Resistor_SMD:R_0402_1005Metric,LCD backlight,TFT0961: Vf 3.0V If 15mA (~4.5 mW); đổi màn nhiều LED → tính lại công suất,
 1,10R 1/4W,Resistor_SMD:R_0805_2012Metric,flash LED,,
-2,0R,Resistor_SMD:R_0402_1005Metric,DOVDD to 2V8_CAM; RTC_3V3 to VBAT_MCU,,
-2,600R@100MHz,Inductor_SMD:L_0603_1608Metric,VDDA; CAM AVDD,,
+3,0R,Resistor_SMD:R_0402_1005Metric,DOVDD to 2V8_CAM; RTC_3V3 to VBAT_MCU; PCLK series R41 (22-33R nếu dội),,
+4,600R@100MHz,Inductor_SMD:L_0603_1608Metric,VDDA; CAM AVDD; CAM DVDD FB3; CAM AGND FB4,,
 1,25MHz CL12pF,VERIFY: 3225 4-pin,HSE,LCSC C9006,
 1,32.768kHz CL9pF,VERIFY: 3215,LSE,LCSC C97605 (LSEDRV medium-high),
 3,AO3400,Package_TO_SOT_SMD:SOT-23,flash LED; LCD backlight; BAT measure switch driver,,
@@ -49,11 +52,12 @@
 1,Top-push tact C&K KMR2,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,RESET (small; faces up),,
 3,Solder jumper (open),Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm,BOOT0 pad (tweezers); CAM AF VCC; CAM AF GND,PCB only - no part; JP2/JP3 bridge only for OV5640-AF,
 1,USB-C 16pin,VERIFY: exact part,USB,,
-1,FPC 24pin 0.5mm,VERIFY: top/bottom contact,camera DVP (WeAct pinout: OV2640/OV5640/OV7670/OV7725),,
+1,FPC 24P 0.5mm KH-FPC0.5-H1.0SMT-24P-QCHF (LCSC C3250121),cam-charm:FPC-SMD_24P-P0.50_KH-FPC0.5-H1.0SMT-24P-QCHF,camera DVP (WeAct pinout) - H1.0 double-sided contact: insert cable so module pin 1 lands on pad 1,,
 1,LCD 0.96in QDtech TFT0961 13pin 0.7mm,cam-charm:LCD_TFT0961_13P_P0.7mm,ST7735S 80x160 IPS,https://www.lcdwiki.com/res/MSP0961/TFT0961-SPEC.pdf,4.5
 1,microSD socket,VERIFY: exact part,SD,,
 1,SWD 5pin 1.27mm,Connector_PinHeader_1.27mm:PinHeader_1x05_P1.27mm_Vertical,SWD,,
 1,Battery pads 2pin,VERIFY,LiPo 503450 1000mAh (5x34x50 mm) with PCM,,3.24
 10,TestPoint,TestPoint:TestPoint_Pad_D1.5mm,VBUS; VBAT_CELL; VSYS; 3V3; 2V8_CAM; DVDD_CAM; VBAT_MCU; VCAP1; VCAP2; GND,SMD pad no part,
 7,TestPoint pogo,TestPoint:TestPoint_Pad_D1.5mm,VSYS; GND; PWR_EN; 3V3; SWDIO; SWCLK; NRST,pogo programming cluster bottom side 2.54mm pitch; SMD pad no part,
+1,GPIO 2x16 2.54mm,Connector_PinHeader_2.54mm:PinHeader_2x16_P2.54mm_Vertical,J7 spare GPIO (28 IO + 2x3V3 + 2xGND),hand solder / DNP if not needed,
 ,,,,,46.94

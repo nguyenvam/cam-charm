@@ -23,7 +23,7 @@ Ghi chú:
 - Phí Extended ($60) là khoản lớn nhất ở SL 5. Giảm được: tự hàn nút/USB-C/microSD/FPC (−$15…21), đổi 68k, 2.2uF 0402, BAT54WS sang mã Basic.
 - MCU ở LCSC $6.09/con (chính hãng ST) — Taobao 21.5 CNY ≈ $3 nhưng không đảm bảo nguồn gốc.
 - Tụ tải thạch anh đã sửa trong schematic: HSE C9006 (CL 12 pF) → C42/C43 = 18 pF; LSE C97605 (CL 9 pF) → C44/C45 = 12 pF (cả hai Basic).
-- **Phải kiểm trước khi đặt:** FPC C262669 là loại tiếp điểm dưới — kiểm chiều cáp camera. Footprint USB-C/microSD phải khớp mã chọn.
+- **Phải kiểm trước khi đặt:** FPC C3250121 (KH-FPC0.5-H1.0SMT-24P, cao 1.0 mm, tiếp điểm 2 mặt) — lật cáp là đảo thứ tự chân: phải cắm đúng mặt để chân 1 module trùng pad 1. Footprint USB-C/microSD phải khớp mã chọn.
 - Màn, camera, pin: chưa tra được giá Taobao trực tiếp, vẫn là ước tính.
 
 ---

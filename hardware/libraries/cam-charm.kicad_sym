@@ -201,14 +201,14 @@
 			)
 		)
 		(property "Value" "OV2640_FPC24"
-			(at 0 -33.02 0)
+			(at 0 -38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "cam-charm:FPC-SMD_24P-P0.50_KH-FPC0.5-H1.0SMT-24P-QCHF"
 			(at 0 0 0)
 			(effects
 				(font
@@ -217,7 +217,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://dl.espressif.com/dl/schematics/Camera_OV2640.pdf"
+		(property "Datasheet" "WeAct MiniSTM32H7xx SchDoc V12, trang 03-DCMI (docs/ref/STM32H7xx SchDoc V12.pdf)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -226,7 +226,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "OV2640 module FPC 24 chân 0.5mm. Tên chân = tên của sensor (Y2..Y9 = DCMI_D0..D7). Đối chiếu: https://dl.espressif.com/dl/schematics/Camera_OV2640.pdf (đánh số ngược: chân n ở đây = chân 25-n ở đó)."
+		(property "Description" "FPC 24 chân 0.5mm, pinout WeAct (OV2640/OV5640/OV7670/OV7725). Y2..Y9 = DCMI_D0..D7. 23/24 = AF_VCC/AF_GND cho OV5640-AF (qua JP2/JP3). 25/26 = tai giữ connector -> GND."
 			(at 0 0 0)
 			(effects
 				(font
@@ -238,7 +238,7 @@
 		(symbol "OV2640_FPC24_0_1"
 			(rectangle
 				(start -5.08 30.48)
-				(end 7.62 -31.75)
+				(end 15.24 -31.75)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -252,7 +252,7 @@
 			(pin passive line
 				(at -7.62 29.21 0)
 				(length 2.54)
-				(name "NC"
+				(name "STROBE"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -648,7 +648,7 @@
 			(pin passive line
 				(at -7.62 -26.67 0)
 				(length 2.54)
-				(name "Y1"
+				(name "AF_VCC"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -666,7 +666,7 @@
 			(pin passive line
 				(at -7.62 -29.21 0)
 				(length 2.54)
-				(name "Y0"
+				(name "AF_GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -674,6 +674,42 @@
 					)
 				)
 				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 17.78 -26.67 180)
+				(length 2.54)
+				(name "SHIELD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 17.78 -29.21 180)
+				(length 2.54)
+				(name "SHIELD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1565,11 +1601,41 @@
 				(alternate "USB_OTG_FS_DP" bidirectional line)
 			)
 			(unit_name "SYSTEM")
+			(pin bidirectional line
+				(at 25.4 -5.08 180)
+				(length 2.54)
+				(name "PA9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "68"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "DAC1_EXTI9" bidirectional line)
+				(alternate "DCMI_D0" bidirectional line)
+				(alternate "ETH_TX_ER" bidirectional line)
+				(alternate "HRTIM_CHC1" bidirectional line)
+				(alternate "I2C3_SMBA" bidirectional line)
+				(alternate "I2S2_CK" bidirectional line)
+				(alternate "LPUART1_TX" bidirectional line)
+				(alternate "LTDC_R5" bidirectional line)
+				(alternate "SPI2_SCK" bidirectional line)
+				(alternate "TIM1_CH2" bidirectional line)
+				(alternate "USART1_TX" bidirectional line)
+				(alternate "USB_OTG_FS_VBUS" bidirectional line)
+			)
 		)
 		(symbol "STM32H750VBTx_Split_3_1"
 			(rectangle
 				(start -17.78 15.24)
-				(end 17.78 -15.24)
+				(end 17.78 -17.78)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -2044,6 +2110,32 @@
 				(alternate "UART4_TX" bidirectional line)
 			)
 			(unit_name "CAMERA")
+			(pin bidirectional line
+				(at 20.32 -15.24 180)
+				(length 2.54)
+				(name "PD7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "88"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(alternate "DFSDM1_CKIN1" bidirectional line)
+				(alternate "DFSDM1_DATIN4" bidirectional line)
+				(alternate "FMC_NE1" bidirectional line)
+				(alternate "I2S1_SDO" bidirectional line)
+				(alternate "SDMMC2_CMD" bidirectional line)
+				(alternate "SPDIFRX1_IN0" bidirectional line)
+				(alternate "SPI1_MOSI" bidirectional line)
+				(alternate "USART2_CK" bidirectional line)
+			)
 		)
 		(symbol "STM32H750VBTx_Split_4_1"
 			(rectangle
@@ -2918,36 +3010,6 @@
 			(pin bidirectional line
 				(at -10.16 15.24 0)
 				(length 2.54)
-				(name "PA9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "68"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "DAC1_EXTI9" bidirectional line)
-				(alternate "DCMI_D0" bidirectional line)
-				(alternate "ETH_TX_ER" bidirectional line)
-				(alternate "HRTIM_CHC1" bidirectional line)
-				(alternate "I2C3_SMBA" bidirectional line)
-				(alternate "I2S2_CK" bidirectional line)
-				(alternate "LPUART1_TX" bidirectional line)
-				(alternate "LTDC_R5" bidirectional line)
-				(alternate "SPI2_SCK" bidirectional line)
-				(alternate "TIM1_CH2" bidirectional line)
-				(alternate "USART1_TX" bidirectional line)
-				(alternate "USB_OTG_FS_VBUS" bidirectional line)
-			)
-			(pin bidirectional line
-				(at -10.16 12.7 0)
-				(length 2.54)
 				(name "PA10"
 					(effects
 						(font
@@ -2973,7 +3035,7 @@
 				(alternate "USB_OTG_FS_ID" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -10.16 10.16 0)
+				(at -10.16 12.7 0)
 				(length 2.54)
 				(name "PA15"
 					(effects
@@ -3007,7 +3069,7 @@
 				(alternate "UART7_TX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -10.16 7.62 0)
+				(at -10.16 10.16 0)
 				(length 2.54)
 				(name "PB0"
 					(effects
@@ -3040,7 +3102,7 @@
 				(alternate "USB_OTG_HS_ULPI_D1" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -10.16 5.08 0)
+				(at -10.16 7.62 0)
 				(length 2.54)
 				(name "PB1"
 					(effects
@@ -3069,7 +3131,7 @@
 				(alternate "USB_OTG_HS_ULPI_D2" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -10.16 2.54 0)
+				(at -10.16 5.08 0)
 				(length 2.54)
 				(name "PB3"
 					(effects
@@ -3098,7 +3160,7 @@
 				(alternate "UART7_RX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -10.16 0 0)
+				(at -10.16 2.54 0)
 				(length 2.54)
 				(name "PB4"
 					(effects
@@ -3129,7 +3191,7 @@
 				(alternate "UART7_TX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -10.16 -2.54 0)
+				(at -10.16 0 0)
 				(length 2.54)
 				(name "PB5"
 					(effects
@@ -3163,7 +3225,7 @@
 				(alternate "USB_OTG_HS_ULPI_D7" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -10.16 -5.08 0)
+				(at -10.16 -2.54 0)
 				(length 2.54)
 				(name "PB10"
 					(effects
@@ -3193,7 +3255,7 @@
 				(alternate "USB_OTG_HS_ULPI_D3" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -10.16 -7.62 0)
+				(at -10.16 -5.08 0)
 				(length 2.54)
 				(name "PB11"
 					(effects
@@ -3223,7 +3285,7 @@
 				(alternate "USB_OTG_HS_ULPI_D4" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -10.16 -10.16 0)
+				(at -10.16 -7.62 0)
 				(length 2.54)
 				(name "PB12"
 					(effects
@@ -3254,7 +3316,7 @@
 				(alternate "USB_OTG_HS_ULPI_D5" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -10.16 -12.7 0)
+				(at -10.16 -10.16 0)
 				(length 2.54)
 				(name "PB13"
 					(effects
@@ -3284,7 +3346,7 @@
 				(alternate "USB_OTG_HS_VBUS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -10.16 -15.24 0)
+				(at -10.16 -12.7 0)
 				(length 2.54)
 				(name "PB14"
 					(effects
@@ -3315,7 +3377,7 @@
 				(alternate "USB_OTG_HS_DM" bidirectional line)
 			)
 			(pin bidirectional line
-				(at -10.16 -17.78 0)
+				(at -10.16 -15.24 0)
 				(length 2.54)
 				(name "PB15"
 					(effects
@@ -3478,32 +3540,6 @@
 			(pin bidirectional line
 				(at 10.16 5.08 180)
 				(length 2.54)
-				(name "PD7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "88"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(alternate "DFSDM1_CKIN1" bidirectional line)
-				(alternate "DFSDM1_DATIN4" bidirectional line)
-				(alternate "FMC_NE1" bidirectional line)
-				(alternate "I2S1_SDO" bidirectional line)
-				(alternate "SDMMC2_CMD" bidirectional line)
-				(alternate "SPDIFRX1_IN0" bidirectional line)
-				(alternate "SPI1_MOSI" bidirectional line)
-				(alternate "USART2_CK" bidirectional line)
-			)
-			(pin bidirectional line
-				(at 10.16 2.54 180)
-				(length 2.54)
 				(name "PD8"
 					(effects
 						(font
@@ -3526,7 +3562,7 @@
 				(alternate "USART3_TX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 10.16 0 180)
+				(at 10.16 2.54 180)
 				(length 2.54)
 				(name "PD9"
 					(effects
@@ -3550,7 +3586,7 @@
 				(alternate "USART3_RX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 10.16 -2.54 180)
+				(at 10.16 0 180)
 				(length 2.54)
 				(name "PD10"
 					(effects
@@ -3574,7 +3610,7 @@
 				(alternate "USART3_CK" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 10.16 -5.08 180)
+				(at 10.16 -2.54 180)
 				(length 2.54)
 				(name "PD14"
 					(effects
@@ -3597,7 +3633,7 @@
 				(alternate "UART8_CTS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 10.16 -7.62 180)
+				(at 10.16 -5.08 180)
 				(length 2.54)
 				(name "PD15"
 					(effects
@@ -3624,7 +3660,7 @@
 				(alternate "UART8_RTS" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 10.16 -10.16 180)
+				(at 10.16 -7.62 180)
 				(length 2.54)
 				(name "PE3"
 					(effects
@@ -3647,7 +3683,7 @@
 				(alternate "TIM15_BKIN" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 10.16 -12.7 180)
+				(at 10.16 -10.16 180)
 				(length 2.54)
 				(name "PE7"
 					(effects
@@ -3673,7 +3709,7 @@
 				(alternate "UART7_RX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 10.16 -15.24 180)
+				(at 10.16 -12.7 180)
 				(length 2.54)
 				(name "PE8"
 					(effects
@@ -3700,7 +3736,7 @@
 				(alternate "UART7_TX" bidirectional line)
 			)
 			(pin bidirectional line
-				(at 10.16 -17.78 180)
+				(at 10.16 -15.24 180)
 				(length 2.54)
 				(name "PE15"
 					(effects
